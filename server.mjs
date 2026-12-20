@@ -420,7 +420,7 @@ async function poll() {
         offset=u.update_id+1;
       }
     } catch(e) {
-      console.error('Telegram polling недоступен');
+      console.error('Telegram polling unavailable:',String(e?.message||'unknown').replaceAll(config.token,'[redacted]'));
       await new Promise(r=>setTimeout(r,5000));
     }
   }
