@@ -449,7 +449,8 @@ server.listen(config.port,config.host,()=>{
   console.log('Lucky Exchange: http://'+config.host+':'+server.address().port);
   if (config.token) {
     telegram('getMe').then(me=>{
-      if (me.username?.toLowerCase()!=='lucky_exchange_info_bot_bot') {
+      const expected=(process.env.BOT_EXPECTED_USERNAME||'').replace(/^@/,'').toLowerCase();
+      if (expected && me.username?.toLowerCase()!==expected) {
         console.warn('Bot polling disabled: BOT_TOKEN belongs to @'+(me.username||'unknown')+'. Expected @lucky_exchange_info_bot_bot.');
         return;
       }
