@@ -17,8 +17,8 @@ const expected=(process.env.BOT_EXPECTED_USERNAME||'').replace(/^@/,'').toLowerC
 const isRedirect=mode==='redirect';
 const name=isRedirect?'USDT Crypto Exchange | Buy & Sell Crypto':'Lucky Exchange';
 const description=isRedirect
-  ? 'our bot @lucky_exch_bot_bot\\n\\nWelcome to Lucky Exchange.\\n\\nExchange cryptocurrency and traditional currencies in a few simple steps. Choose a currency pair, review the indicative rate and send your request. Our exchange team will confirm availability and the final terms.\\n\\nExchange requests are currently disabled pending activation.\\n\\nour bot @lucky_exch_bot_bot'
-  : 'Welcome to Lucky Exchange.\\n\\nExchange cryptocurrency and traditional currencies in a few simple steps. Choose a currency pair, review the indicative rate and send your request. Our exchange team will confirm availability and the final terms.\\n\\nExchange requests are currently disabled pending activation.';
+  ? 'our bot @lucky_exch_bot_bot\n\nWelcome to Lucky Exchange.\n\nExchange cryptocurrency and traditional currencies in a few simple steps. Choose a currency pair, review the indicative rate and send your request. Our exchange team will confirm availability and the final terms.\n\nExchange requests are currently disabled pending activation.\n\nour bot @lucky_exch_bot_bot'
+  : 'Welcome to Lucky Exchange.\n\nExchange cryptocurrency and traditional currencies in a few simple steps. Choose a currency pair, review the indicative rate and send your request. Our exchange team will confirm availability and the final terms.\n\nExchange requests are currently disabled pending activation.';
 const me=await call('getMe',{});
 if (expected && me.username?.toLowerCase()!==expected) {
   console.warn('BOT_TOKEN belongs to @'+(me.username||'unknown')+'; expected @'+expected+'. Profile not changed.');
