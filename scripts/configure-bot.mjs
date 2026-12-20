@@ -13,8 +13,8 @@ async function call(method,data,form=false) {
   return result.result;
 }
 const me=await call('getMe',{});
-if (me.username?.toLowerCase()!=='lucky_exch_bot_bot') {
-  console.warn('BOT_TOKEN belongs to @'+(me.username||'unknown')+'; expected @lucky_exch_bot_bot. Profile not changed.');
+if (me.username?.toLowerCase()!=='lucky_exchange_info_bot_bot') {
+  console.warn('BOT_TOKEN belongs to @'+(me.username||'unknown')+'; expected @lucky_exchange_info_bot_bot. Profile not changed.');
   process.exit(0);
 }
 await call('setMyName',{name:'USDT Crypto Exchange | Buy & Sell Crypto'});
