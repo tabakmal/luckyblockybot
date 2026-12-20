@@ -20,12 +20,13 @@ if (me.username?.toLowerCase()!=='lucky_exchange_info_bot_bot') {
 await call('setMyName',{name:'USDT Crypto Exchange | Buy & Sell Crypto'});
 const description='Welcome to Lucky Exchange.\n\nExchange cryptocurrency and traditional currencies in a few simple steps. Choose a currency pair, review the indicative rate and send your request. Our exchange team will confirm availability and the final terms.';
 await call('setMyDescription',{description:description+'\n\nExchange requests are currently disabled pending activation.'});
-await call('setMyShortDescription',{short_description:'Crypto exchange information · Requests currently disabled'});
+await call('setMyShortDescription',{short_description:''});
 for (const lang of ['',...languages]) {
-  try {await call('setMyCommands',{commands:commandsFor(lang||'en'),...(lang?{language_code:lang}:{})});}
-  catch {console.warn('Could not update commands for '+(lang||'default'));}
+  try {
+    await call('setMyCommands',{commands:[{command:'start',description:'Open Lucky Exchange'}],...(lang?{language_code:lang}:{})});
+  } catch {console.warn('Could not update commands for '+(lang||'default'));}
 }
-await call('setChatMenuButton',{menu_button:{type:'web_app',text:'Open exchange',web_app:{url:config.url}}});
+await call('setChatMenuButton',{menu_button:{type:'default'}});
 try {
   const form=new FormData();
   form.set('photo',JSON.stringify({type:'static',photo:'attach://avatar'}));
