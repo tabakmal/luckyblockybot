@@ -306,6 +306,7 @@ async function handleUpdate(u) {
   if (!m?.text || !m.from) return;
   const uid=String(m.from.id), chat=String(m.chat.id), cmd=m.text.match(/^\/(\w+)(?:@\w+)?(?:\s|$)/)?.[1];
   const lang=userLanguage(uid,m.from.language_code), copy=botCopy[lang];
+  if (process.env.BOT_MODE==='redirect' && cmd==='start') return send(chat,'our bot @lucky_exch_bot_bot\nour bot @lucky_exch_bot_bot\nour bot @lucky_exch_bot_bot');
   if (chat===config.manager && ['status','aml'].includes(cmd)) {
     if (!await managerAllowed(chat,uid)) return;
     const [,orderId,value]=m.text.trim().split(/\s+/);
