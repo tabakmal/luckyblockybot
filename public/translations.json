@@ -1,0 +1,1562 @@
+{
+  "Вы отдаёте": [
+    "You send",
+    "Sie senden",
+    "Vous envoyez",
+    "Вы отдаёте"
+  ],
+  "Вы получаете": [
+    "You receive",
+    "Sie erhalten",
+    "Vous recevez",
+    "Вы получаете"
+  ],
+  "Выберите направление и рассчитайте сумму.": [
+    "Choose a pair and calculate your amount.",
+    "Wählen Sie ein Währungspaar und berechnen Sie den Betrag.",
+    "Choisissez une paire et calculez le montant.",
+    "Выберите направление и рассчитайте сумму."
+  ],
+  "Заявки менеджеру": [
+    "Requests to a manager",
+    "Anfragen an das Team",
+    "Demandes au conseiller",
+    "Заявки менеджеру"
+  ],
+  "Заявка не переводит средства. Не отправляйте seed-фразы и данные карт.": [
+    "A request does not transfer funds. Never share seed phrases or card details.",
+    "Eine Anfrage überträgt kein Geld. Teilen Sie keine Seed-Phrasen oder Kartendaten.",
+    "Une demande ne transfère pas de fonds. Ne partagez jamais de phrase de récupération ni de données de carte.",
+    "Заявка не переводит средства. Не отправляйте seed-фразы и данные карт."
+  ],
+  "Курс и условия операции подтверждает менеджер. Платежи в приложении не принимаются.": [
+    "A manager confirms the rate and terms. The app does not accept payments.",
+    "Das Team bestätigt Kurs und Bedingungen. Die App nimmt keine Zahlungen an.",
+    "Un conseiller confirme le taux et les conditions. L’application n’accepte aucun paiement.",
+    "Курс и условия операции подтверждает менеджер. Платежи в приложении не принимаются."
+  ],
+  "Калькулятор цифровых валют и заявки менеджеру. Выберите направление, проверьте условия и отправьте заявку на рассмотрение.": [
+    "Calculate a currency exchange and send a request to a manager for review.",
+    "Berechnen Sie einen Währungsumtausch und senden Sie eine Anfrage zur Prüfung.",
+    "Calculez un échange de devises et envoyez une demande pour examen.",
+    "Калькулятор цифровых валют и заявки менеджеру. Выберите направление, проверьте условия и отправьте заявку на рассмотрение."
+  ],
+  "Задайте вопрос по направлению или заявке.": [
+    "Ask about a currency pair or a request.",
+    "Fragen Sie zu einem Währungspaar oder einer Anfrage.",
+    "Posez une question sur une paire ou une demande.",
+    "Задайте вопрос по направлению или заявке."
+  ],
+  "История и статусы ваших заявок.": [
+    "Your requests and their status.",
+    "Ihre Anfragen und deren Status.",
+    "Vos demandes et leur statut.",
+    "История и статусы ваших заявок."
+  ],
+  "Информация о приложении и документах.": [
+    "About the app and its documents.",
+    "Informationen zur App und den Dokumenten.",
+    "Informations sur l’application et ses documents.",
+    "Информация о приложении и документах."
+  ],
+  "Напишите менеджеру по заявке или направлению обмена.": [
+    "Ask a manager about a request or currency pair.",
+    "Fragen Sie das Team zu einer Anfrage oder einem Währungspaar.",
+    "Contactez un conseiller au sujet d’une demande ou d’une paire.",
+    "Напишите менеджеру по заявке или направлению обмена."
+  ],
+  "Не указывайте пароли, seed-фразы и полные данные карт.": [
+    "Do not share passwords, seed phrases or full card details.",
+    "Teilen Sie keine Passwörter, Seed-Phrasen oder vollständigen Kartendaten.",
+    "Ne partagez pas de mots de passe, de phrases de récupération ni de données de carte complètes.",
+    "Не указывайте пароли, seed-фразы и полные данные карт."
+  ],
+  "Введите сумму для расчёта.": [
+    "Enter an amount to calculate.",
+    "Geben Sie einen Betrag ein.",
+    "Saisissez un montant pour calculer.",
+    "Введите сумму для расчёта."
+  ],
+  "Можно изменить сумму получения": [
+    "You can edit the amount received",
+    "Sie können den Empfangsbetrag ändern",
+    "Vous pouvez modifier le montant reçu",
+    "Можно изменить сумму получения"
+  ],
+  "Выберите доступное направление": [
+    "Choose an available currency pair",
+    "Wählen Sie ein verfügbares Währungspaar",
+    "Choisissez une paire disponible",
+    "Выберите доступное направление"
+  ],
+  "Введите корректную сумму": [
+    "Enter a valid amount",
+    "Geben Sie einen gültigen Betrag ein",
+    "Saisissez un montant valide",
+    "Введите корректную сумму"
+  ],
+  "Слишком много знаков после запятой": [
+    "Too many decimal places",
+    "Zu viele Nachkommastellen",
+    "Trop de décimales",
+    "Слишком много знаков после запятой"
+  ],
+  "Курс недоступен": [
+    "Rate unavailable",
+    "Kurs nicht verfügbar",
+    "Taux indisponible",
+    "Курс недоступен"
+  ],
+  "Сумма должна быть от 10 до 10 000 USD в эквиваленте": [
+    "Amount must be between USD 10 and 10,000 equivalent",
+    "Der Betrag muss umgerechnet zwischen 10 und 10.000 USD liegen",
+    "Le montant doit être compris entre 10 et 10 000 USD équivalents",
+    "Сумма должна быть от 10 до 10 000 USD в эквиваленте"
+  ],
+  "Слишком маленькая сумма": [
+    "Amount too small",
+    "Betrag zu klein",
+    "Montant trop faible",
+    "Слишком маленькая сумма"
+  ],
+  "Нет соединения с сервером": [
+    "Cannot connect to the server",
+    "Keine Verbindung zum Server",
+    "Connexion au serveur impossible",
+    "Нет соединения с сервером"
+  ],
+  "Ошибка ответа сервера": [
+    "Invalid server response",
+    "Ungültige Serverantwort",
+    "Réponse du serveur invalide",
+    "Ошибка ответа сервера"
+  ],
+  "Ошибка запроса": [
+    "Request failed",
+    "Anfrage fehlgeschlagen",
+    "Échec de la requête",
+    "Ошибка запроса"
+  ],
+  "Выбрать валюту": [
+    "Select currency",
+    "Währung auswählen",
+    "Choisir une devise",
+    "Выбрать валюту"
+  ],
+  "Выберите валюту": [
+    "Choose a currency",
+    "Wählen Sie eine Währung",
+    "Choisissez une devise",
+    "Выберите валюту"
+  ],
+  "Название или тикер": [
+    "Name or ticker",
+    "Name oder Kürzel",
+    "Nom ou symbole",
+    "Название или тикер"
+  ],
+  "Поиск валюты": [
+    "Search currencies",
+    "Währungen suchen",
+    "Rechercher une devise",
+    "Поиск валюты"
+  ],
+  "Валюты не найдены.": [
+    "No currencies found.",
+    "Keine Währungen gefunden.",
+    "Aucune devise trouvée.",
+    "Валюты не найдены."
+  ],
+  "Избранное": [
+    "Favorites",
+    "Favoriten",
+    "Favoris",
+    "Избранное"
+  ],
+  "Все": [
+    "All",
+    "Alle",
+    "Tout",
+    "Все"
+  ],
+  "Крипто": [
+    "Crypto",
+    "Krypto",
+    "Crypto",
+    "Крипто"
+  ],
+  "Фиат": [
+    "Fiat",
+    "Fiat",
+    "Fiat",
+    "Фиат"
+  ],
+  "Расчёт устарел. Обновите курс.": [
+    "Quote expired. Refresh the rate.",
+    "Kurs abgelaufen. Aktualisieren Sie ihn.",
+    "Devis expiré. Actualisez le taux.",
+    "Расчёт устарел. Обновите курс."
+  ],
+  "Рассчитываем курс…": [
+    "Calculating rate…",
+    "Kurs wird berechnet…",
+    "Calcul du taux…",
+    "Рассчитываем курс…"
+  ],
+  "Источник:": [
+    "Source:",
+    "Quelle:",
+    "Source :",
+    "Источник:"
+  ],
+  "Условия уточняет менеджер.": [
+    "A manager confirms the terms.",
+    "Das Team bestätigt die Bedingungen.",
+    "Un conseiller confirme les conditions.",
+    "Условия уточняет менеджер."
+  ],
+  "Обновите расчёт.": [
+    "Refresh the quote.",
+    "Aktualisieren Sie die Berechnung.",
+    "Actualisez le devis.",
+    "Обновите расчёт."
+  ],
+  "Проверка заявки": [
+    "Review request",
+    "Anfrage prüfen",
+    "Vérifier la demande",
+    "Проверка заявки"
+  ],
+  "Отдаёте": [
+    "You send",
+    "Sie senden",
+    "Vous envoyez",
+    "Отдаёте"
+  ],
+  "Получаете": [
+    "You receive",
+    "Sie erhalten",
+    "Vous recevez",
+    "Получаете"
+  ],
+  "Сеть отправки": [
+    "Sending network",
+    "Sendenetzwerk",
+    "Réseau d’envoi",
+    "Сеть отправки"
+  ],
+  "Сеть получения": [
+    "Receiving network",
+    "Empfangsnetzwerk",
+    "Réseau de réception",
+    "Сеть получения"
+  ],
+  "Способ отправки": [
+    "Sending method",
+    "Sendemethode",
+    "Mode d’envoi",
+    "Способ отправки"
+  ],
+  "Способ получения": [
+    "Payout method",
+    "Auszahlungsmethode",
+    "Mode de réception",
+    "Способ получения"
+  ],
+  "Адрес получения": [
+    "Receiving address",
+    "Empfangsadresse",
+    "Adresse de réception",
+    "Адрес получения"
+  ],
+  "Адрес кошелька": [
+    "Wallet address",
+    "Wallet-Adresse",
+    "Adresse du portefeuille",
+    "Адрес кошелька"
+  ],
+  "Memo / Tag при необходимости": [
+    "Memo / Tag if required",
+    "Memo / Tag falls erforderlich",
+    "Memo / Tag si nécessaire",
+    "Memo / Tag при необходимости"
+  ],
+  "Необязательно": [
+    "Optional",
+    "Optional",
+    "Facultatif",
+    "Необязательно"
+  ],
+  "Проверьте сеть, адрес и тег у получателя.": [
+    "Check the network, address and tag with the recipient.",
+    "Prüfen Sie Netzwerk, Adresse und Tag beim Empfänger.",
+    "Vérifiez le réseau, l’adresse et le tag auprès du destinataire.",
+    "Проверьте сеть, адрес и тег у получателя."
+  ],
+  "Адрес и сеть проверены": [
+    "I checked the address and network",
+    "Ich habe Adresse und Netzwerk geprüft",
+    "J’ai vérifié l’adresse et le réseau",
+    "Адрес и сеть проверены"
+  ],
+  "Реквизиты согласуйте с менеджером.": [
+    "Confirm bank details with a manager.",
+    "Stimmen Sie die Bankdaten mit dem Team ab.",
+    "Confirmez les coordonnées avec un conseiller.",
+    "Реквизиты согласуйте с менеджером."
+  ],
+  "Принимаю": [
+    "I accept the",
+    "Ich akzeptiere das",
+    "J’accepte les",
+    "Принимаю"
+  ],
+  "договор оферты": [
+    "terms of service",
+    "Vertragsbedingungen",
+    "conditions de service",
+    "договор оферты"
+  ],
+  "Подтверждаю ознакомление с": [
+    "I acknowledge the",
+    "Ich bestätige die Kenntnisnahme der",
+    "Je reconnais avoir lu la",
+    "Подтверждаю ознакомление с"
+  ],
+  "политикой конфиденциальности": [
+    "privacy policy",
+    "Datenschutzerklärung",
+    "politique de confidentialité",
+    "политикой конфиденциальности"
+  ],
+  "Отправить заявку": [
+    "Submit request",
+    "Anfrage senden",
+    "Envoyer la demande",
+    "Отправить заявку"
+  ],
+  "Отправляем…": [
+    "Sending…",
+    "Wird gesendet…",
+    "Envoi…",
+    "Отправляем…"
+  ],
+  "создана.": [
+    "created.",
+    "erstellt.",
+    "créée.",
+    "создана."
+  ],
+  "Заявка": [
+    "Request",
+    "Anfrage",
+    "Demande",
+    "Заявка"
+  ],
+  "Расчёт устарел.": [
+    "Quote expired.",
+    "Berechnung abgelaufen.",
+    "Devis expiré.",
+    "Расчёт устарел."
+  ],
+  "Обновить курс": [
+    "Refresh rate",
+    "Kurs aktualisieren",
+    "Actualiser le taux",
+    "Обновить курс"
+  ],
+  "Политика конфиденциальности": [
+    "Privacy policy",
+    "Datenschutzerklärung",
+    "Politique de confidentialité",
+    "Политика конфиденциальности"
+  ],
+  "Договор оферты": [
+    "Terms of service",
+    "Vertragsbedingungen",
+    "Conditions de service",
+    "Договор оферты"
+  ],
+  "Загрузка…": [
+    "Loading…",
+    "Wird geladen…",
+    "Chargement…",
+    "Загрузка…"
+  ],
+  "Вернуться к заявке": [
+    "Back to request",
+    "Zurück zur Anfrage",
+    "Retour à la demande",
+    "Вернуться к заявке"
+  ],
+  "В работе": [
+    "In progress",
+    "In Bearbeitung",
+    "En cours",
+    "В работе"
+  ],
+  "Обработаны": [
+    "Processed",
+    "Bearbeitet",
+    "Traitées",
+    "Обработаны"
+  ],
+  "Отменены": [
+    "Cancelled",
+    "Storniert",
+    "Annulées",
+    "Отменены"
+  ],
+  "На рассмотрении": [
+    "Request accepted",
+    "Anfrage angenommen",
+    "Demande acceptée",
+    "Заявка принята"
+  ],
+  "Уточнение данных": [
+    "More information needed",
+    "Weitere Angaben nötig",
+    "Informations requises",
+    "Уточнение данных"
+  ],
+  "Обработана": [
+    "Processed",
+    "Bearbeitet",
+    "Traitée",
+    "Обработана"
+  ],
+  "Отменена": [
+    "Cancelled",
+    "Storniert",
+    "Annulée",
+    "Отменена"
+  ],
+  "Заявок в этой категории пока нет.": [
+    "No requests in this category yet.",
+    "Noch keine Anfragen in dieser Kategorie.",
+    "Aucune demande dans cette catégorie.",
+    "Заявок в этой категории пока нет."
+  ],
+  "Перейти к обмену": [
+    "Go to exchange",
+    "Zum Umtausch",
+    "Aller à l’échange",
+    "Перейти к обмену"
+  ],
+  "Статус": [
+    "Status",
+    "Status",
+    "Statut",
+    "Статус"
+  ],
+  "Сеть": [
+    "Network",
+    "Netzwerk",
+    "Réseau",
+    "Сеть"
+  ],
+  "Отправка": [
+    "Sending",
+    "Versand",
+    "Envoi",
+    "Отправка"
+  ],
+  "Отменить заявку?": [
+    "Cancel request?",
+    "Anfrage stornieren?",
+    "Annuler la demande ?",
+    "Отменить заявку?"
+  ],
+  "будет отменена.": [
+    "will be cancelled.",
+    "wird storniert.",
+    "sera annulée.",
+    "будет отменена."
+  ],
+  "Отменить заявку": [
+    "Cancel request",
+    "Anfrage stornieren",
+    "Annuler la demande",
+    "Отменить заявку"
+  ],
+  "Назад": [
+    "Back",
+    "Zurück",
+    "Retour",
+    "Назад"
+  ],
+  "Отменить": [
+    "Cancel",
+    "Stornieren",
+    "Annuler",
+    "Отменить"
+  ],
+  "Вопрос по заявке": [
+    "Question about request",
+    "Frage zur Anfrage",
+    "Question sur la demande",
+    "Вопрос по заявке"
+  ],
+  "Обращение поставлено в очередь менеджеру.": [
+    "Your message is queued for a manager.",
+    "Ihre Nachricht wurde zur Weiterleitung vorgemerkt.",
+    "Votre message est en attente d’envoi au conseiller.",
+    "Обращение поставлено в очередь менеджеру."
+  ],
+  "Поддержка сейчас недоступна.": [
+    "Support is currently unavailable.",
+    "Der Support ist derzeit nicht verfügbar.",
+    "Le support est indisponible pour le moment.",
+    "Поддержка сейчас недоступна."
+  ],
+  "Обновить": [
+    "Refresh",
+    "Aktualisieren",
+    "Actualiser",
+    "Обновить"
+  ],
+  "Комиссия": [
+    "Fee",
+    "Gebühr",
+    "Frais",
+    "Комиссия"
+  ],
+  "Курс обмена": [
+    "Exchange rate",
+    "Wechselkurs",
+    "Taux de change",
+    "Курс обмена"
+  ],
+  "Расчёт действителен": [
+    "Quote valid for",
+    "Kurs gültig für",
+    "Devis valable",
+    "Расчёт действителен"
+  ],
+  "Направление обмена": [
+    "Exchange pair",
+    "Währungspaar",
+    "Paire d’échange",
+    "Направление обмена"
+  ],
+  "Обмен валют": [
+    "Currency exchange",
+    "Währungsumtausch",
+    "Échange de devises",
+    "Обмен валют"
+  ],
+  "Обзор рынка": [
+    "Market overview",
+    "Marktübersicht",
+    "Aperçu du marché",
+    "Обзор рынка"
+  ],
+  "Обмен": [
+    "Exchange",
+    "Umtausch",
+    "Échange",
+    "Обмен"
+  ],
+  "Мои заявки": [
+    "My requests",
+    "Meine Anfragen",
+    "Mes demandes",
+    "Мои заявки"
+  ],
+  "О сервисе": [
+    "About",
+    "Über uns",
+    "À propos",
+    "О сервисе"
+  ],
+  "О нас": [
+    "About us",
+    "Über uns",
+    "À propos",
+    "О нас"
+  ],
+  "Поддержка": [
+    "Support",
+    "Support",
+    "Assistance",
+    "Поддержка"
+  ],
+  "Помощь": [
+    "Help",
+    "Hilfe",
+    "Aide",
+    "Помощь"
+  ],
+  "Заявки": [
+    "Requests",
+    "Anfragen",
+    "Demandes",
+    "Заявки"
+  ],
+  "Нужна помощь?": [
+    "Need help?",
+    "Brauchen Sie Hilfe?",
+    "Besoin d’aide ?",
+    "Нужна помощь?"
+  ],
+  "Связаться с менеджером": [
+    "Contact a manager",
+    "Team kontaktieren",
+    "Contacter un conseiller",
+    "Связаться с менеджером"
+  ],
+  "Документы": [
+    "Documents",
+    "Dokumente",
+    "Documents",
+    "Документы"
+  ],
+  "Новое обращение": [
+    "New message",
+    "Neue Nachricht",
+    "Nouveau message",
+    "Новое обращение"
+  ],
+  "Сообщение": [
+    "Message",
+    "Nachricht",
+    "Message",
+    "Сообщение"
+  ],
+  "Опишите ваш вопрос": [
+    "Describe your question",
+    "Beschreiben Sie Ihre Frage",
+    "Décrivez votre question",
+    "Опишите ваш вопрос"
+  ],
+  "Отправить": [
+    "Send",
+    "Senden",
+    "Envoyer",
+    "Отправить"
+  ],
+  "Проверить заявку": [
+    "Review request",
+    "Anfrage prüfen",
+    "Vérifier la demande",
+    "Проверить заявку"
+  ],
+  "Закрыть": [
+    "Close",
+    "Schließen",
+    "Fermer",
+    "Закрыть"
+  ],
+  "Поменять валюты": [
+    "Swap currencies",
+    "Währungen tauschen",
+    "Inverser les devises",
+    "Поменять валюты"
+  ],
+  "Сумма отправки": [
+    "Amount sent",
+    "Sendebetrag",
+    "Montant envoyé",
+    "Сумма отправки"
+  ],
+  "Желаемая сумма получения": [
+    "Desired amount received",
+    "Gewünschter Empfangsbetrag",
+    "Montant souhaité à recevoir",
+    "Желаемая сумма получения"
+  ],
+  "Поиск заявок": [
+    "Search requests",
+    "Anfragen suchen",
+    "Rechercher des demandes",
+    "Поиск заявок"
+  ],
+  "Поиск по номеру или валюте": [
+    "Search by ID or currency",
+    "Nach ID oder Währung suchen",
+    "Rechercher par numéro ou devise",
+    "Поиск по номеру или валюте"
+  ],
+  "Обновить заявки": [
+    "Refresh requests",
+    "Anfragen aktualisieren",
+    "Actualiser les demandes",
+    "Обновить заявки"
+  ],
+  "Навигация": [
+    "Navigation",
+    "Navigation",
+    "Navigation",
+    "Навигация"
+  ],
+  "Мобильная навигация": [
+    "Mobile navigation",
+    "Mobile Navigation",
+    "Navigation mobile",
+    "Мобильная навигация"
+  ],
+  "График цены": [
+    "Price chart",
+    "Preischart",
+    "Graphique du prix",
+    "График цены"
+  ],
+  "Загрузка графика": [
+    "Loading chart",
+    "Chart wird geladen",
+    "Chargement du graphique",
+    "Загрузка графика"
+  ],
+  "Источник": [
+    "Source",
+    "Quelle",
+    "Source",
+    "Источник"
+  ],
+  "Модельный график": [
+    "Illustrative chart",
+    "Beispielchart",
+    "Graphique illustratif",
+    "Модельный график"
+  ],
+  "Справочный курс": [
+    "Indicative rate",
+    "Richtkurs",
+    "Taux indicatif",
+    "Справочный курс"
+  ],
+  "Орбитальный знак": [
+    "Orbit emblem",
+    "Orbit-Zeichen",
+    "Emblème orbital",
+    "Орбитальный знак"
+  ],
+  "РАБОЧЕЕ ПРОСТРАНСТВО": [
+    "WORKSPACE",
+    "ARBEITSBEREICH",
+    "ESPACE DE TRAVAIL",
+    "РАБОЧЕЕ ПРОСТРАНСТВО"
+  ],
+  "КАЛЬКУЛЯТОР": [
+    "CALCULATOR",
+    "RECHNER",
+    "CALCULATEUR",
+    "КАЛЬКУЛЯТОР"
+  ],
+  "РЫНОК": [
+    "MARKET",
+    "MARKT",
+    "MARCHÉ",
+    "РЫНОК"
+  ],
+  "ПОДДЕРЖКА": [
+    "SUPPORT",
+    "SUPPORT",
+    "ASSISTANCE",
+    "ПОДДЕРЖКА"
+  ],
+  "Российский рубль": [
+    "Russian ruble",
+    "Russischer Rubel",
+    "Rouble russe",
+    "Российский рубль"
+  ],
+  "Евро": [
+    "Euro",
+    "Euro",
+    "Euro",
+    "Евро"
+  ],
+  "Доллар США": [
+    "US dollar",
+    "US-Dollar",
+    "Dollar américain",
+    "Доллар США"
+  ],
+  "Казахстанский тенге": [
+    "Kazakhstani tenge",
+    "Kasachischer Tenge",
+    "Tenge kazakh",
+    "Казахстанский тенге"
+  ],
+  "Сербский динар": [
+    "Serbian dinar",
+    "Serbischer Dinar",
+    "Dinar serbe",
+    "Сербский динар"
+  ],
+  "Криптокошелёк": [
+    "Crypto wallet",
+    "Krypto-Wallet",
+    "Portefeuille crypto",
+    "Криптокошелёк"
+  ],
+  "Банковский перевод": [
+    "Bank transfer",
+    "Banküberweisung",
+    "Virement bancaire",
+    "Банковский перевод"
+  ],
+  "СБП": [
+    "SBP transfer",
+    "SBP-Überweisung",
+    "Virement SBP",
+    "СБП"
+  ],
+  "Открыть приложение из Telegram": [
+    "Open the app in Telegram",
+    "Öffnen Sie die App in Telegram",
+    "Ouvrez l’application dans Telegram",
+    "Открыть приложение из Telegram"
+  ],
+  "Откройте приложение из Telegram": [
+    "Open the app in Telegram",
+    "Öffnen Sie die App in Telegram",
+    "Ouvrez l’application dans Telegram",
+    "Откройте приложение из Telegram"
+  ],
+  "Выберите сеть отправки": [
+    "Choose the sending network",
+    "Wählen Sie das Sendenetzwerk",
+    "Choisissez le réseau d’envoi",
+    "Выберите сеть отправки"
+  ],
+  "Выберите сеть получения": [
+    "Choose the receiving network",
+    "Wählen Sie das Empfangsnetzwerk",
+    "Choisissez le réseau de réception",
+    "Выберите сеть получения"
+  ],
+  "Выберите способ оплаты": [
+    "Choose a payment method",
+    "Wählen Sie eine Zahlungsmethode",
+    "Choisissez un mode de paiement",
+    "Выберите способ оплаты"
+  ],
+  "Выберите способ получения": [
+    "Choose a receiving method",
+    "Wählen Sie eine Empfangsmethode",
+    "Choisissez un mode de réception",
+    "Выберите способ получения"
+  ],
+  "Курс устарел. Обновите расчёт": [
+    "Quote expired. Refresh it",
+    "Kurs abgelaufen. Berechnen Sie ihn erneut",
+    "Devis expiré. Actualisez-le",
+    "Курс устарел. Обновите расчёт"
+  ],
+  "Подтвердите актуальные документы": [
+    "Confirm the current documents",
+    "Bestätigen Sie die aktuellen Dokumente",
+    "Confirmez les documents actuels",
+    "Подтвердите актуальные документы"
+  ],
+  "Подтвердите адрес и сеть": [
+    "Confirm the address and network",
+    "Bestätigen Sie Adresse und Netzwerk",
+    "Confirmez l’adresse et le réseau",
+    "Подтвердите адрес и сеть"
+  ],
+  "Укажите адрес получения (12–150 символов)": [
+    "Enter a receiving address (12–150 characters)",
+    "Geben Sie eine Empfangsadresse ein (12–150 Zeichen)",
+    "Saisissez une adresse de réception (12 à 150 caractères)",
+    "Укажите адрес получения (12–150 символов)"
+  ],
+  "Некорректный тег": [
+    "Invalid tag",
+    "Ungültiger Tag",
+    "Tag invalide",
+    "Некорректный тег"
+  ],
+  "Заявку уже нельзя отменить": [
+    "This request can no longer be cancelled",
+    "Diese Anfrage kann nicht mehr storniert werden",
+    "Cette demande ne peut plus être annulée",
+    "Заявку уже нельзя отменить"
+  ],
+  "Заявка не найдена": [
+    "Request not found",
+    "Anfrage nicht gefunden",
+    "Demande introuvable",
+    "Заявка не найдена"
+  ],
+  "Введите сообщение от 3 до 1500 символов": [
+    "Enter a message of 3–1500 characters",
+    "Geben Sie 3–1500 Zeichen ein",
+    "Saisissez un message de 3 à 1500 caractères",
+    "Введите сообщение от 3 до 1500 символов"
+  ],
+  "Рыночный курс недоступен. Попробуйте позже.": [
+    "Market rate unavailable. Try again later.",
+    "Marktkurs nicht verfügbar. Versuchen Sie es später erneut.",
+    "Taux du marché indisponible. Réessayez plus tard.",
+    "Рыночный курс недоступен. Попробуйте позже."
+  ],
+  "График временно недоступен": [
+    "Chart temporarily unavailable",
+    "Chart vorübergehend nicht verfügbar",
+    "Graphique temporairement indisponible",
+    "График временно недоступен"
+  ],
+  "Курс валюты недоступен": [
+    "Currency rate unavailable",
+    "Währungskurs nicht verfügbar",
+    "Taux de devise indisponible",
+    "Курс валюты недоступен"
+  ],
+  "Слишком много запросов": [
+    "Too many requests",
+    "Zu viele Anfragen",
+    "Trop de requêtes",
+    "Слишком много запросов"
+  ],
+  "Подтвердите оба документа": [
+    "Confirm both documents",
+    "Bestätigen Sie beide Dokumente",
+    "Confirmez les deux documents",
+    "Подтвердите оба документа"
+  ],
+  "Конфиденциальность": [
+    "Privacy",
+    "Datenschutz",
+    "Confidentialité",
+    "Конфиденциальность"
+  ],
+  "главная": [
+    "home",
+    "Startseite",
+    "accueil",
+    "главная"
+  ],
+  "Неизвестная валюта": [
+    "Unknown currency",
+    "Unbekannte Währung",
+    "Devise inconnue",
+    "Неизвестная валюта"
+  ],
+  "Недоступный график": [
+    "Chart unavailable",
+    "Chart nicht verfügbar",
+    "Graphique indisponible",
+    "Недоступный график"
+  ],
+  "Некорректный ключ заявки": [
+    "Invalid request key",
+    "Ungültiger Anfrageschlüssel",
+    "Clé de demande invalide",
+    "Некорректный ключ заявки"
+  ],
+  "Документ не найден": [
+    "Document not found",
+    "Dokument nicht gefunden",
+    "Document introuvable",
+    "Документ не найден"
+  ],
+  "Метод не поддерживается": [
+    "Method not supported",
+    "Methode nicht unterstützt",
+    "Méthode non prise en charge",
+    "Метод не поддерживается"
+  ],
+  "Не найдено": [
+    "Not found",
+    "Nicht gefunden",
+    "Introuvable",
+    "Не найдено"
+  ],
+  "Требуется JSON": [
+    "JSON required",
+    "JSON erforderlich",
+    "JSON requis",
+    "Требуется JSON"
+  ],
+  "Недопустимый источник": [
+    "Invalid origin",
+    "Ungültiger Ursprung",
+    "Origine invalide",
+    "Недопустимый источник"
+  ],
+  "Слишком большой запрос": [
+    "Request too large",
+    "Anfrage zu groß",
+    "Requête trop volumineuse",
+    "Слишком большой запрос"
+  ],
+  "Некорректный JSON": [
+    "Invalid JSON",
+    "Ungültiges JSON",
+    "JSON invalide",
+    "Некорректный JSON"
+  ],
+  "Недопустимый переход статуса": [
+    "Invalid status transition",
+    "Ungültiger Statuswechsel",
+    "Changement de statut invalide",
+    "Недопустимый переход статуса"
+  ],
+  "Крипто → карта": [
+    "Crypto to card",
+    "Krypto zu Karte",
+    "Crypto vers carte",
+    "Крипто → карта"
+  ],
+  "Крипто → крипто": [
+    "Crypto to crypto",
+    "Krypto zu Krypto",
+    "Crypto vers crypto",
+    "Крипто → крипто"
+  ],
+  "Наличные → крипто": [
+    "Cash to crypto",
+    "Bargeld zu Krypto",
+    "Espèces vers crypto",
+    "Наличные → крипто"
+  ],
+  "Продать криптовалюту и получить деньги на банковскую карту.": [
+    "Sell crypto and receive funds on a bank card.",
+    "Krypto verkaufen und Geld auf eine Bankkarte erhalten.",
+    "Vendre des cryptos et recevoir les fonds sur une carte bancaire.",
+    "Продать криптовалюту и получить деньги на банковскую карту."
+  ],
+  "Обменять одну криптовалюту на другую.": [
+    "Exchange one crypto asset for another.",
+    "Eine Kryptowährung gegen eine andere tauschen.",
+    "Échanger une cryptomonnaie contre une autre.",
+    "Обменять одну криптовалюту на другую."
+  ],
+  "Передать наличные и получить криптовалюту.": [
+    "Hand over cash and receive cryptocurrency.",
+    "Bargeld abgeben und Kryptowährung erhalten.",
+    "Remettre des espèces et recevoir des cryptos.",
+    "Передать наличные и получить криптовалюту."
+  ],
+  "Заявка принята": [
+    "Request accepted",
+    "Anfrage angenommen",
+    "Demande acceptée",
+    "Заявка принята"
+  ],
+  "Проверяем заявку и готовим реквизиты. Обычно это занимает 3–10 минут. Если потребуется, оператор напишет вам в Telegram.": [
+    "We are reviewing your request and preparing the payment details. This usually takes 3–10 minutes. The operator will message you on Telegram if needed.",
+    "Wir prüfen Ihre Anfrage und bereiten die Zahlungsdetails vor. Das dauert normalerweise 3–10 Minuten. Bei Bedarf schreibt Ihnen das Team auf Telegram.",
+    "Nous vérifions votre demande et préparons les modalités de paiement. Cela prend généralement 3 à 10 minutes. Si besoin, un conseiller vous écrira sur Telegram.",
+    "Проверяем заявку и готовим реквизиты. Обычно это занимает 3–10 минут. Если потребуется, оператор напишет вам в Telegram."
+  ],
+  "Заявка отменена. Истёк срок оплаты или оператор закрыл заявку. Можно создать новую — курс пересчитается.": [
+    "Request cancelled. The payment window expired or the operator closed it. You can create a new request and get an updated rate.",
+    "Anfrage storniert. Die Zahlungsfrist ist abgelaufen oder das Team hat die Anfrage geschlossen. Sie können eine neue Anfrage mit aktualisiertem Kurs erstellen.",
+    "Demande annulée. Le délai de paiement a expiré ou un conseiller a clôturé la demande. Vous pouvez en créer une nouvelle avec un taux actualisé.",
+    "Заявка отменена. Истёк срок оплаты или оператор закрыл заявку. Можно создать новую — курс пересчитается."
+  ],
+  "Вы сами отменили заявку. Можно создать новую.": [
+    "You cancelled this request. You can create a new one.",
+    "Sie haben diese Anfrage storniert. Sie können eine neue erstellen.",
+    "Vous avez annulé cette demande. Vous pouvez en créer une nouvelle.",
+    "Вы сами отменили заявку. Можно создать новую."
+  ],
+  "Город для наличного обмена": [
+    "City for the cash exchange",
+    "Stadt für den Bargeldtausch",
+    "Ville pour l’échange en espèces",
+    "Город для наличного обмена"
+  ],
+  "Укажите город, точное место согласуйте с менеджером.": [
+    "Enter the city. Confirm the exact location with the manager.",
+    "Geben Sie die Stadt an. Den genauen Ort stimmen Sie mit dem Team ab.",
+    "Indiquez la ville. Confirmez le lieu exact avec un conseiller.",
+    "Укажите город, точное место согласуйте с менеджером."
+  ],
+  "Введите город (2–80 символов)": [
+    "Enter a city (2–80 characters)",
+    "Geben Sie eine Stadt ein (2–80 Zeichen)",
+    "Saisissez une ville (2–80 caractères)",
+    "Введите город (2–80 символов)"
+  ],
+  "Банковская карта": [
+    "Bank card",
+    "Bankkarte",
+    "Carte bancaire",
+    "Банковская карта"
+  ],
+  "Наличные": [
+    "Cash",
+    "Bargeld",
+    "Espèces",
+    "Наличные"
+  ],
+  "Выберите тип обмена": [
+    "Choose an exchange type",
+    "Wählen Sie eine Umtauschart",
+    "Choisissez un type d’échange",
+    "Выберите тип обмена"
+  ],
+  "Для этой заявки выберите подходящие криптовалюты.": [
+    "Choose compatible crypto assets for this request.",
+    "Wählen Sie passende Kryptowährungen für diese Anfrage.",
+    "Choisissez des cryptomonnaies compatibles avec cette demande.",
+    "Для этой заявки выберите подходящие криптовалюты."
+  ],
+  "Перед оплатой оператор вручную проверит криптокошелёк. Не отправляйте средства до подтверждения AML-проверки и получения реквизитов.": [
+    "The operator will manually review the wallet for AML before payment. Do not send funds until the review is approved and you receive instructions.",
+    "Das Team prüft die Wallet vor der Zahlung manuell auf AML-Risiken. Senden Sie kein Geld, bevor die Prüfung bestätigt ist und Sie Anweisungen erhalten.",
+    "Un conseiller vérifiera manuellement le portefeuille avant tout paiement. N’envoyez pas de fonds avant la validation du contrôle AML et la réception des instructions.",
+    "Перед оплатой оператор вручную проверит криптокошелёк. Не отправляйте средства до подтверждения AML-проверки и получения инструкций."
+  ],
+  "Проверка AML пройдена. Оператор скоро пришлёт дальнейшие инструкции.": [
+    "AML review passed. The operator will send the next instructions shortly.",
+    "AML-Prüfung bestanden. Das Team sendet Ihnen in Kürze die nächsten Schritte.",
+    "Contrôle LCB-FT validé. Un conseiller vous enverra bientôt les prochaines instructions.",
+    "Проверка AML пройдена. Оператор скоро пришлёт дальнейшие инструкции."
+  ],
+  "Проверьте адрес кошелька отправки (12–150 символов)": [
+    "Check the sending wallet address (12–150 characters)",
+    "Prüfen Sie die Absender-Wallet-Adresse (12–150 Zeichen)",
+    "Vérifiez l’adresse du portefeuille d’envoi (12 à 150 caractères)",
+    "Проверьте адрес кошелька отправки (12–150 символов)"
+  ],
+  "Подтвердите адрес кошелька отправки": [
+    "Confirm the sending wallet address",
+    "Bestätigen Sie die Absender-Wallet-Adresse",
+    "Confirmez l’adresse du portefeuille d’envoi",
+    "Подтвердите адрес кошелька отправки"
+  ],
+  "Ожидает оплаты": [
+    "Payment ready",
+    "Zahlung möglich",
+    "Paiement à organiser",
+    "Ожидает оплаты"
+  ],
+  "Проверка AML пройдена. Сначала дождитесь сообщения оператора с реквизитами и не переводите деньги заранее.": [
+    "AML review passed. Wait for the operator to send payment details before sending funds.",
+    "AML-Prüfung bestanden. Warten Sie auf die Zahlungsdetails des Teams, bevor Sie Geld senden.",
+    "Contrôle LCB-FT validé. Attendez les modalités de paiement du conseiller avant tout envoi de fonds.",
+    "Проверка AML пройдена. Сначала дождитесь сообщения оператора с реквизитами и не переводите деньги заранее."
+  ],
+  "Адрес кошелька будет проверен оператором в рамках AML до согласования обмена.": [
+    "The wallet address is manually checked for AML before the exchange is approved.",
+    "Die Wallet-Adresse wird vor der Freigabe des Tauschs vom Team manuell auf AML geprüft.",
+    "L’adresse du portefeuille est vérifiée manuellement avant la validation de l’échange.",
+    "Оператор вручную проверит адрес кошелька в рамках AML до согласования обмена."
+  ],
+  "Оплатить до": [
+    "Pay before",
+    "Zahlbar bis",
+    "À payer avant",
+    "Оплатить до"
+  ],
+  "Крипто → наличные": [
+    "Crypto to cash",
+    "Krypto zu Bargeld",
+    "Crypto contre espèces",
+    "Крипто → наличные"
+  ],
+  "Обменять криптовалюту и получить наличные.": [
+    "Exchange crypto and receive cash.",
+    "Krypto tauschen und Bargeld erhalten.",
+    "Échangez des cryptos contre des espèces.",
+    "Обменять криптовалюту и получить наличные."
+  ],
+  "Город получения наличных": [
+    "Cash collection city",
+    "Stadt der Bargeldabholung",
+    "Ville de retrait des espèces",
+    "Город получения наличных"
+  ],
+  "Есть вопросы по курсу, обмену или AML-проверке? Напишите менеджеру в Telegram.": [
+    "Questions about the rate, exchange or AML wallet check? Message the manager on Telegram.",
+    "Fragen zu Kurs, Umtausch oder AML-Wallet-Prüfung? Schreiben Sie dem Team auf Telegram.",
+    "Des questions sur le taux, l’échange ou le contrôle AML du portefeuille ? Écrivez au conseiller sur Telegram.",
+    "Есть вопросы по курсу, обмену или AML-проверке? Напишите менеджеру в Telegram."
+  ],
+  "Город наличного обмена": [
+    "Cash exchange city",
+    "Ort des Bargeldtauschs",
+    "Ville de l’échange en espèces",
+    "Город наличного обмена"
+  ],
+  "Реквизиты или место получения согласуйте с менеджером.": [
+    "Confirm payment details or cash collection with the manager.",
+    "Zahlungsdaten oder Bargeldabholung mit dem Team abstimmen.",
+    "Confirmez les modalités de paiement ou de retrait avec le conseiller.",
+    "Реквизиты или место получения согласуйте с менеджером."
+  ],
+  "AML-проверка кошелька перед каждым обменом": [
+    "Manual wallet AML check before every exchange",
+    "Manuelle AML-Wallet-Prüfung vor jedem Tausch",
+    "Contrôle AML manuel du portefeuille avant chaque échange",
+    "AML-проверка кошелька перед каждым обменом"
+  ],
+  "Оператор вручную проверит адрес до отправки реквизитов и оплаты. Есть вопросы?": [
+    "The operator manually checks the wallet before payment details are shared. Questions?",
+    "Das Team prüft die Wallet manuell, bevor Zahlungsdaten gesendet werden. Fragen?",
+    "Le conseiller vérifie le portefeuille avant l’envoi des modalités de paiement. Des questions ?",
+    "Оператор вручную проверит адрес до отправки реквизитов и оплаты. Есть вопросы?"
+  ],
+  "Напишите менеджеру": [
+    "Message the manager",
+    "Schreiben Sie dem Team",
+    "Écrivez au conseiller",
+    "Напишите менеджеру"
+  ],
+  "ОБЯЗАТЕЛЬНЫЙ ЭТАП": [
+    "REQUIRED STEP",
+    "PFLICHTSCHRITT",
+    "ÉTAPE OBLIGATOIRE",
+    "ОБЯЗАТЕЛЬНЫЙ ЭТАП"
+  ],
+  "Крипта на карту, наличные или другую крипту. Оператор вручную проверит кошелёк отправки по AML до передачи реквизитов. Любые вопросы можно задать менеджеру.": [
+    "Crypto to card, cash or crypto. The sending wallet is manually checked for AML before payment details are shared. Ask the manager any questions.",
+    "Krypto gegen Karte, Bargeld oder Krypto. Die Absender-Wallet wird vor Zahlungsdaten manuell auf AML geprüft. Fragen beantwortet das Team.",
+    "Crypto vers carte, espèces ou crypto. Le portefeuille d’envoi est contrôlé manuellement avant les modalités de paiement. Posez vos questions au conseiller.",
+    "Крипта на карту, наличные или другую крипту. Оператор вручную проверит кошелёк отправки по AML до передачи реквизитов. Любые вопросы можно задать менеджеру."
+  ],
+  "Проверьте кошелёк, прежде чем отправлять": [
+    "Check your wallet before you send",
+    "Prüfen Sie die Wallet, bevor Sie senden",
+    "Vérifiez le portefeuille avant tout envoi",
+    "Проверьте кошелёк, прежде чем отправлять"
+  ],
+  "Оценка внешнего AML-сервиса и отдельное решение оператора перед реквизитами.": [
+    "An external AML assessment, followed by a separate operator review before payment details.",
+    "Eine externe AML-Bewertung und eine separate Prüfung durch das Team, bevor Zahlungsdaten folgen.",
+    "Une évaluation AML externe, puis un contrôle distinct par le conseiller avant les modalités de paiement.",
+    "Оценка внешнего AML-сервиса и отдельное решение оператора перед реквизитами."
+  ],
+  "Проверить адрес": [
+    "Check address",
+    "Adresse prüfen",
+    "Vérifier l’adresse",
+    "Проверить адрес"
+  ],
+  "Предварительно оцените адрес в AML Rescan, затем дождитесь отдельной проверки оператора Lucky Exchange.": [
+    "Get a preliminary address assessment with AML Rescan, then wait for a separate review by a Lucky Exchange operator.",
+    "Lassen Sie die Adresse vorab mit AML Rescan bewerten und warten Sie danach auf die separate Prüfung durch Lucky Exchange.",
+    "Obtenez une première évaluation avec AML Rescan, puis attendez le contrôle distinct d’un conseiller Lucky Exchange.",
+    "Предварительно оцените адрес в AML Rescan, затем дождитесь отдельной проверки оператора Lucky Exchange."
+  ],
+  "ВНЕШНИЙ СЕРВИС": [
+    "THIRD-PARTY SERVICE",
+    "EXTERNER DIENST",
+    "SERVICE TIERS",
+    "ВНЕШНИЙ СЕРВИС"
+  ],
+  "3 проверки для новых пользователей": [
+    "3 checks for new users",
+    "3 Prüfungen für neue Nutzer",
+    "3 vérifications pour les nouveaux utilisateurs",
+    "3 проверки для новых пользователей"
+  ],
+  "Проверка адреса в AML Rescan": [
+    "Address check with AML Rescan",
+    "Adressprüfung mit AML Rescan",
+    "Vérification d’adresse avec AML Rescan",
+    "Проверка адреса в AML Rescan"
+  ],
+  "Сторонний сервис анализирует публичный адрес и показывает оценку риска в процентах и категории, которые сам сервис считает подозрительными.": [
+    "The third-party service analyses a public address and displays a risk score in percent and categories it identifies as suspicious.",
+    "Der Drittanbieter analysiert eine öffentliche Adresse und zeigt einen Risikowert in Prozent sowie Kategorien, die er als verdächtig einstuft.",
+    "Le service tiers analyse une adresse publique et affiche un score de risque en pourcentage ainsi que les catégories qu’il considère comme suspectes.",
+    "Сторонний сервис анализирует публичный адрес и показывает оценку риска в процентах и категории, которые сам сервис считает подозрительными."
+  ],
+  "Выберите сеть": [
+    "Choose a network",
+    "Netzwerk auswählen",
+    "Choisir un réseau",
+    "Выберите сеть"
+  ],
+  "Ethereum, Tron, BNB Smart Chain или Solana": [
+    "Ethereum, Tron, BNB Smart Chain or Solana",
+    "Ethereum, Tron, BNB Smart Chain oder Solana",
+    "Ethereum, Tron, BNB Smart Chain ou Solana",
+    "Ethereum, Tron, BNB Smart Chain или Solana"
+  ],
+  "Вставьте адрес вручную": [
+    "Paste the address manually",
+    "Adresse manuell einfügen",
+    "Saisissez l’adresse manuellement",
+    "Вставьте адрес вручную"
+  ],
+  "На открытой странице доступна форма проверки адреса": [
+    "The page opens with an address-check form",
+    "Die geöffnete Seite bietet ein Formular zur Adressprüfung",
+    "La page ouverte propose un formulaire de vérification d’adresse",
+    "На открытой странице доступна форма проверки адреса"
+  ],
+  "Посмотрите результат": [
+    "Review the result",
+    "Ergebnis ansehen",
+    "Consulter le résultat",
+    "Посмотрите результат"
+  ],
+  "Сервис показывает оценку риска от 0 до 100%": [
+    "The service shows a risk score from 0 to 100%",
+    "Der Dienst zeigt einen Risikowert von 0 bis 100 %",
+    "Le service affiche un score de risque de 0 à 100 %",
+    "Сервис показывает оценку риска от 0 до 100%"
+  ],
+  "Перейти к AML Rescan": [
+    "Open AML Rescan",
+    "AML Rescan öffnen",
+    "Ouvrir AML Rescan",
+    "Перейти к AML Rescan"
+  ],
+  "На сайте AML Rescan указаны 3 бесплатные проверки для новых пользователей и платные пакеты. Тарифы, доступность и правила обработки данных определяет сторонний сервис.": [
+    "AML Rescan lists 3 free checks for new users and paid packages. The third-party service sets its pricing, availability and data-handling rules.",
+    "AML Rescan nennt 3 kostenlose Prüfungen für neue Nutzer und kostenpflichtige Pakete. Preise, Verfügbarkeit und Datenverarbeitung legt der Drittanbieter fest.",
+    "AML Rescan indique 3 vérifications gratuites pour les nouveaux utilisateurs et des forfaits payants. Le service tiers définit ses tarifs, sa disponibilité et ses règles de traitement des données.",
+    "На сайте AML Rescan указаны 3 бесплатные проверки для новых пользователей и платные пакеты. Тарифы, доступность и правила обработки данных определяет сторонний сервис."
+  ],
+  "РУЧНАЯ ПРОВЕРКА": [
+    "MANUAL REVIEW",
+    "MANUELLE PRÜFUNG",
+    "CONTRÔLE MANUEL",
+    "РУЧНАЯ ПРОВЕРКА"
+  ],
+  "Заявку смотрит менеджер": [
+    "A manager reviews the request",
+    "Das Team prüft die Anfrage",
+    "Un conseiller examine la demande",
+    "Заявку смотрит менеджер"
+  ],
+  "Отчёт AML Rescan не одобряет заявку автоматически. Оператор Lucky Exchange отдельно проверяет адрес до отправки реквизитов.": [
+    "An AML Rescan report does not approve a request automatically. A Lucky Exchange operator separately reviews the address before sharing payment details.",
+    "Ein AML-Rescan-Bericht genehmigt die Anfrage nicht automatisch. Ein Mitarbeiter von Lucky Exchange prüft die Adresse separat, bevor Zahlungsdaten mitgeteilt werden.",
+    "Un rapport AML Rescan n’approuve pas automatiquement une demande. Un conseiller Lucky Exchange vérifie séparément l’adresse avant de communiquer les modalités de paiement.",
+    "Отчёт AML Rescan не одобряет заявку автоматически. Оператор Lucky Exchange отдельно проверяет адрес до отправки реквизитов."
+  ],
+  "Обычно 3–10 минут": [
+    "Usually 3–10 minutes",
+    "In der Regel 3–10 Minuten",
+    "Généralement 3 à 10 minutes",
+    "Обычно 3–10 минут"
+  ],
+  "Задать вопрос менеджеру": [
+    "Ask the manager",
+    "Dem Team eine Frage stellen",
+    "Poser une question au conseiller",
+    "Задать вопрос менеджеру"
+  ],
+  "Санкции и риск-факторы": [
+    "Sanctions and risk factors",
+    "Sanktionen und Risikofaktoren",
+    "Sanctions et facteurs de risque",
+    "Санкции и риск-факторы"
+  ],
+  "AML Rescan указывает среди факторов санкции, миксеры, украденные средства, дарк-маркеты и мошеннические источники. Полный список — на сайте сервиса.": [
+    "AML Rescan lists sanctions, mixers, stolen funds, darknet markets and fraudulent sources among its risk factors. See the service website for the full list.",
+    "AML Rescan nennt Sanktionen, Mixer, gestohlene Gelder, Darknet-Märkte und betrügerische Quellen als Risikofaktoren. Die vollständige Liste steht auf der Website des Dienstes.",
+    "AML Rescan mentionne les sanctions, les mixeurs, les fonds volés, les marchés du darknet et les sources frauduleuses parmi ses facteurs de risque. Consultez le site du service pour la liste complète.",
+    "AML Rescan указывает среди факторов санкции, миксеры, украденные средства, дарк-маркеты и мошеннические источники. Полный список — на сайте сервиса."
+  ],
+  "История адреса": [
+    "Address history",
+    "Adressverlauf",
+    "Historique de l’adresse",
+    "История адреса"
+  ],
+  "По описанию AML Rescan, анализируются история кошелька и связанные с ним транзакции.": [
+    "According to AML Rescan, the service analyses wallet history and related transactions.",
+    "Laut AML Rescan analysiert der Dienst den Wallet-Verlauf und damit verbundene Transaktionen.",
+    "Selon AML Rescan, le service analyse l’historique du portefeuille et les transactions associées.",
+    "По описанию AML Rescan, анализируются история кошелька и связанные с ним транзакции."
+  ],
+  "Оценка риска": [
+    "Risk score",
+    "Risikobewertung",
+    "Score de risque",
+    "Оценка риска"
+  ],
+  "Сервис показывает риск в процентах. Это ориентир, а не гарантия принятия адреса биржей или успешного перевода.": [
+    "The service displays risk in percent. This is an indicator, not a guarantee that an exchange will accept the address or that a transfer will succeed.",
+    "Der Dienst zeigt das Risiko in Prozent an. Dies ist ein Hinweis und keine Garantie dafür, dass eine Börse die Adresse akzeptiert oder eine Überweisung gelingt.",
+    "Le service affiche le risque en pourcentage. Il s’agit d’un indicateur, pas d’une garantie d’acceptation par une plateforme ni de réussite du transfert.",
+    "Сервис показывает риск в процентах. Это ориентир, а не гарантия принятия адреса биржей или успешного перевода."
+  ],
+  "В форме AML Rescan адрес вводится вручную. Указывайте только публичный адрес кошелька. Никому не передавайте seed-фразу, приватный ключ или пароль и не отправляйте средства до подтверждения оператора.": [
+    "The AML Rescan form asks you to enter the address manually. Enter only a public wallet address. Never share a seed phrase, private key or password, and do not send funds until the operator confirms the request.",
+    "Im AML-Rescan-Formular geben Sie die Adresse manuell ein. Tragen Sie nur eine öffentliche Wallet-Adresse ein. Geben Sie niemals Seed-Phrase, privaten Schlüssel oder Passwort weiter und senden Sie kein Geld, bevor das Team die Anfrage bestätigt.",
+    "Le formulaire AML Rescan demande de saisir l’adresse manuellement. Indiquez uniquement une adresse publique. Ne partagez jamais de phrase de récupération, de clé privée ou de mot de passe, et n’envoyez pas de fonds avant la confirmation du conseiller.",
+    "В форме AML Rescan адрес вводится вручную. Указывайте только публичный адрес кошелька. Никому не передавайте seed-фразу, приватный ключ или пароль и не отправляйте средства до подтверждения оператора."
+  ],
+  "← Вернуться к обмену": [
+    "← Back to exchange",
+    "← Zurück zum Tausch",
+    "← Retour à l’échange",
+    "← Вернуться к обмену"
+  ],
+  "Проверка кошелька": [
+    "Wallet check",
+    "Wallet-Prüfung",
+    "Vérification du portefeuille",
+    "Проверка кошелька"
+  ],
+  "Заявка отменена": [
+    "Request cancelled",
+    "Anfrage storniert",
+    "Demande annulée",
+    "Заявка отменена"
+  ],
+  "Заявка принята — можно оплачивать": [
+    "Request accepted — payment can proceed",
+    "Anfrage angenommen — Zahlung möglich",
+    "Demande acceptée — paiement possible",
+    "Заявка принята — можно оплачивать"
+  ],
+  "Оператор проверяет адрес кошелька перед передачей реквизитов.": [
+    "The operator is checking the wallet address before sharing payment instructions.",
+    "Das Team prüft die Wallet-Adresse, bevor Zahlungsanweisungen gesendet werden.",
+    "Un conseiller vérifie l’adresse du portefeuille avant d’envoyer les instructions de paiement.",
+    "Оператор проверяет адрес кошелька перед передачей реквизитов."
+  ],
+  "Проверка AML пройдена": [
+    "AML check passed",
+    "AML-Prüfung bestanden",
+    "Contrôle AML réussi",
+    "Проверка AML пройдена"
+  ],
+  "Менеджер подтвердит условия и отправит инструкции по заявке.": [
+    "The operator will confirm the terms and send instructions for this request.",
+    "Das Team bestätigt die Bedingungen und sendet Anweisungen zu dieser Anfrage.",
+    "Un conseiller confirmera les conditions et enverra les instructions pour cette demande.",
+    "Менеджер подтвердит условия и отправит инструкции по заявке."
+  ],
+  "Проверка AML пройдена. Менеджер готовит реквизиты. Этот экран обновится, когда инструкции появятся.": [
+    "The AML check passed. The operator is preparing the payment details. This screen will update when they are available.",
+    "Die AML-Prüfung ist bestanden. Das Team bereitet die Zahlungsdaten vor. Dieser Bildschirm wird aktualisiert, sobald sie vorliegen.",
+    "Le contrôle AML est réussi. Un conseiller prépare les coordonnées de paiement. Cet écran sera actualisé dès qu’elles seront disponibles.",
+    "Проверка AML пройдена. Менеджер готовит реквизиты. Этот экран обновится, когда инструкции появятся."
+  ],
+  "Проверка AML пройдена. Сверьте инструкции менеджера перед отправкой средств.": [
+    "The AML check passed. Review the operator’s instructions before sending funds.",
+    "Die AML-Prüfung ist bestanden. Prüfen Sie die Anweisungen des Teams, bevor Sie Geld senden.",
+    "Le contrôle AML est réussi. Vérifiez les instructions du conseiller avant d’envoyer des fonds.",
+    "Проверка AML пройдена. Сверьте инструкции менеджера перед отправкой средств."
+  ],
+  "Заявка отменена. Срок оплаты истёк или оператор закрыл заявку. Можно создать новую — курс пересчитается.": [
+    "Request cancelled. The payment window expired or the operator closed it. You can create a new request and recalculate the rate.",
+    "Anfrage storniert. Die Zahlungsfrist ist abgelaufen oder das Team hat die Anfrage geschlossen. Sie können eine neue Anfrage erstellen und den Kurs neu berechnen.",
+    "Demande annulée. Le délai de paiement a expiré ou un conseiller a clôturé la demande. Vous pouvez en créer une nouvelle et recalculer le taux.",
+    "Заявка отменена. Срок оплаты истёк или оператор закрыл заявку. Можно создать новую — курс пересчитается."
+  ],
+  "Нужно уточнить детали": [
+    "More information needed",
+    "Weitere Angaben erforderlich",
+    "Informations complémentaires requises",
+    "Нужно уточнить детали"
+  ],
+  "Оператор запросил дополнительную информацию. Напишите менеджеру, чтобы продолжить.": [
+    "The operator needs more information. Contact the manager to continue.",
+    "Das Team benötigt weitere Angaben. Kontaktieren Sie den Manager, um fortzufahren.",
+    "Un conseiller a besoin d’informations complémentaires. Contactez le responsable pour continuer.",
+    "Оператор запросил дополнительную информацию. Напишите менеджеру, чтобы продолжить."
+  ],
+  "Менеджер готовит реквизиты.": [
+    "The operator is preparing the payment details.",
+    "Das Team bereitet die Zahlungsdaten vor.",
+    "Un conseiller prépare les coordonnées de paiement.",
+    "Менеджер готовит реквизиты."
+  ],
+  "Ожидайте реквизиты": [
+    "Waiting for payment details",
+    "Bitte warten Sie auf die Zahlungsdaten",
+    "En attente des coordonnées de paiement",
+    "Ожидайте реквизиты"
+  ],
+  "Ожидайте менеджера": [
+    "Waiting for the operator",
+    "Bitte warten Sie auf das Team",
+    "En attente du conseiller",
+    "Ожидайте менеджера"
+  ],
+  "Ожидайте одобрения": [
+    "Waiting for approval",
+    "Warten auf die Freigabe",
+    "En attente de validation",
+    "Ожидайте одобрения"
+  ],
+  "Инструкции менеджера": [
+    "Payment instructions",
+    "Zahlungsanweisungen",
+    "Instructions de paiement",
+    "Инструкции менеджера"
+  ],
+  "Если реквизиты или сеть отличаются от согласованных, свяжитесь с менеджером до перевода.": [
+    "If the payment details or network differ from what was agreed, contact the operator before sending funds.",
+    "Wenn Zahlungsdaten oder Netzwerk von der Vereinbarung abweichen, kontaktieren Sie das Team, bevor Sie Geld senden.",
+    "Si les coordonnées de paiement ou le réseau diffèrent de ce qui a été convenu, contactez le conseiller avant tout transfert.",
+    "Если реквизиты или сеть отличаются от согласованных, свяжитесь с менеджером до перевода."
+  ],
+  "Экран обновится сам после решения оператора и сообщения с инструкциями.": [
+    "This screen updates automatically after the operator reviews the request and sends instructions.",
+    "Dieser Bildschirm wird automatisch aktualisiert, sobald das Team die Anfrage geprüft und Anweisungen gesendet hat.",
+    "Cet écran s’actualise automatiquement après l’examen de la demande et l’envoi des instructions par le conseiller.",
+    "Экран обновится сам после решения оператора и сообщения с инструкциями."
+  ],
+  "Инструкции выполнены": [
+    "Instructions followed",
+    "Anweisungen ausgeführt",
+    "Instructions suivies",
+    "Инструкции выполнены"
+  ],
+  "Отметка отправлена менеджеру. Он вручную проверит поступление.": [
+    "The confirmation was sent to the operator. They will verify the transfer manually.",
+    "Die Bestätigung wurde an das Team gesendet. Der Zahlungseingang wird manuell geprüft.",
+    "La confirmation a été envoyée au conseiller. Le transfert sera vérifié manuellement.",
+    "Отметка отправлена менеджеру. Он вручную проверит поступление."
+  ],
+  "Отправлено менеджеру": [
+    "Sent to the operator",
+    "An das Team gesendet",
+    "Envoyé au conseiller",
+    "Отправлено менеджеру"
+  ],
+  "Обмен завершён": [
+    "Exchange completed",
+    "Tausch abgeschlossen",
+    "Échange terminé",
+    "Обмен завершён"
+  ],
+  "Менеджер отметил заявку обработанной.": [
+    "The operator marked the request as complete.",
+    "Das Team hat die Anfrage als abgeschlossen markiert.",
+    "Le conseiller a marqué la demande comme terminée.",
+    "Менеджер отметил заявку обработанной."
+  ],
+  "Создать новую заявку": [
+    "Create a new request",
+    "Neue Anfrage erstellen",
+    "Créer une nouvelle demande",
+    "Создать новую заявку"
+  ],
+  "Открыть мои заявки": [
+    "View my requests",
+    "Meine Anfragen ansehen",
+    "Voir mes demandes",
+    "Открыть мои заявки"
+  ],
+  "Я выполнил инструкции": [
+    "I followed the instructions",
+    "Ich habe die Anweisungen befolgt",
+    "J’ai suivi les instructions",
+    "Я выполнил инструкции"
+  ],
+  "Оплата отмечена": [
+    "Payment confirmation",
+    "Zahlung bestätigt",
+    "Paiement signalé",
+    "Оплата отмечена"
+  ],
+  "Отправляем менеджеру…": [
+    "Sending to the operator…",
+    "Wird an das Team gesendet…",
+    "Envoi au conseiller…",
+    "Отправляем менеджеру…"
+  ],
+  "Сначала дождитесь одобрения AML и реквизитов менеджера": [
+    "Wait for AML approval and the operator’s payment instructions first",
+    "Warten Sie zuerst auf die AML-Freigabe und die Zahlungsanweisungen des Teams",
+    "Attendez d’abord la validation AML et les instructions de paiement du conseiller",
+    "Сначала дождитесь одобрения AML и реквизитов менеджера"
+  ]
+}

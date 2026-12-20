@@ -1,0 +1,74 @@
+[
+  {
+    "en": "Welcome to Lucky Exchange. Request crypto to card, cash or another crypto. Every sending wallet is manually checked for AML before payment details are shared. Questions? Message our manager.",
+    "de": "Willkommen bei Lucky Exchange. Tauschen Sie Krypto gegen Karte, Bargeld oder andere Krypto. Jede Absender-Wallet wird vor Zahlungsdaten manuell auf AML geprüft. Fragen? Schreiben Sie dem Team.",
+    "fr": "Bienvenue chez Lucky Exchange. Demandez un échange crypto vers carte, espèces ou autre crypto. Chaque portefeuille d’envoi est contrôlé manuellement avant les modalités de paiement. Des questions ? Écrivez au conseiller.",
+    "ru": "Добро пожаловать в Lucky Exchange. Крипта на карту, наличные или другую крипту. Оператор вручную проверит кошелёк по AML до отправки реквизитов. Есть вопросы? Напишите менеджеру."
+  },
+  {
+    "en": "Start with a pair and an amount. We manually review the sending wallet for AML before the next step. Ask the manager if anything is unclear.",
+    "de": "Wählen Sie Währungspaar und Betrag. Vor dem nächsten Schritt prüft das Team die Absender-Wallet manuell auf AML. Bei Fragen hilft der Manager.",
+    "fr": "Choisissez une paire et un montant. Le portefeuille d’envoi est contrôlé manuellement avant la suite. Le conseiller répond à vos questions.",
+    "ru": "Выберите пару и сумму. До следующего шага оператор вручную проверит кошелёк отправки по AML. Если что-то непонятно, спросите менеджера."
+  },
+  {
+    "en": "Check the indicative rate in the mini app. Do not send funds until the wallet review is approved and the manager confirms the instructions.",
+    "de": "Prüfen Sie den Richtkurs in der Mini-App. Senden Sie kein Geld, bevor die Wallet-Prüfung bestätigt ist und das Team die Anweisungen sendet.",
+    "fr": "Consultez le taux indicatif dans la mini-app. N’envoyez pas de fonds avant la validation du portefeuille et les instructions du conseiller.",
+    "ru": "Посмотрите ориентировочный курс в мини-приложении. Не переводите средства до AML-проверки кошелька и сообщения менеджера."
+  },
+  {
+    "en": "Card, cash or crypto. Choose how you want to receive funds and send a request. The wallet AML check happens before payment details are shared.",
+    "de": "Karte, Bargeld oder Krypto. Wählen Sie den Auszahlungsweg und senden Sie eine Anfrage. Die Wallet wird vor Zahlungsdaten manuell auf AML geprüft.",
+    "fr": "Carte, espèces ou crypto. Choisissez votre mode de réception et envoyez une demande. Le contrôle AML du portefeuille précède les modalités de paiement.",
+    "ru": "Карта, наличные или крипта. Выберите способ получения и отправьте заявку. AML-проверка кошелька проходит до отправки реквизитов."
+  },
+  {
+    "en": "Your wallet address is part of the request so our operator can review it. Never send a seed phrase, password or private key.",
+    "de": "Ihre Wallet-Adresse wird für die manuelle Prüfung angegeben. Senden Sie niemals Seed-Phrase, Passwort oder privaten Schlüssel.",
+    "fr": "Votre adresse de portefeuille sert au contrôle manuel. N’envoyez jamais de phrase de récupération, mot de passe ou clé privée.",
+    "ru": "Адрес кошелька нужен для ручной AML-проверки. Не отправляйте seed-фразу, пароль или приватный ключ."
+  },
+  {
+    "en": "A manager checks the wallet for AML before payment. You will receive a status update when the review is complete.",
+    "de": "Das Team prüft die Wallet vor der Zahlung manuell auf AML. Nach der Prüfung erhalten Sie eine Statusmeldung.",
+    "fr": "Le conseiller vérifie manuellement le portefeuille avant le paiement. Vous recevrez une mise à jour après le contrôle.",
+    "ru": "Перед оплатой оператор вручную проверит кошелёк по AML. После проверки вы получите уведомление о статусе."
+  },
+  {
+    "en": "Review the network and sending address carefully. A manager can answer questions about the wallet check and exchange terms.",
+    "de": "Prüfen Sie Netzwerk und Absenderadresse. Das Team beantwortet Fragen zur AML-Prüfung und zu den Umtauschbedingungen.",
+    "fr": "Vérifiez le réseau et l’adresse d’envoi. Le conseiller répond aux questions sur le contrôle AML et les conditions.",
+    "ru": "Внимательно проверьте сеть и адрес отправки. Менеджер ответит на вопросы об AML-проверке и условиях обмена."
+  },
+  {
+    "en": "Need a cash pickup or card payout? Tell us the preferred option. The sending wallet must pass manual AML review first.",
+    "de": "Bargeldabholung oder Kartenauszahlung? Teilen Sie Ihren Wunsch mit. Zuerst muss die Absender-Wallet die manuelle AML-Prüfung bestehen.",
+    "fr": "Retrait en espèces ou versement sur carte ? Indiquez votre préférence. Le portefeuille d’envoi doit d’abord passer le contrôle AML manuel.",
+    "ru": "Нужны наличные или перевод на карту? Укажите удобный вариант. Сначала кошелёк отправки проходит ручную AML-проверку."
+  },
+  {
+    "en": "If a detail is wrong, contact the manager before payment. Do not send funds until the wallet review is approved.",
+    "de": "Ist eine Angabe falsch, kontaktieren Sie das Team vor der Zahlung. Senden Sie kein Geld vor der AML-Freigabe.",
+    "fr": "Une information est incorrecte ? Contactez le conseiller avant le paiement. N’envoyez pas de fonds avant la validation AML.",
+    "ru": "Если в данных ошибка, напишите менеджеру до оплаты. Не переводите средства до подтверждения AML-проверки."
+  },
+  {
+    "en": "Every request is reviewed by a manager. Wallet AML checks are manual, and payment instructions are sent only after approval.",
+    "de": "Jede Anfrage wird vom Team geprüft. Die AML-Wallet-Prüfung erfolgt manuell. Zahlungsdaten folgen erst nach der Freigabe.",
+    "fr": "Chaque demande est examinée par un conseiller. Le contrôle AML du portefeuille est manuel et précède les modalités de paiement.",
+    "ru": "Каждую заявку смотрит оператор. AML-проверка кошелька проводится вручную, реквизиты отправляются после одобрения."
+  },
+  {
+    "en": "Want to ask about rates, networks, cash pickup or card payout? Open the mini app or message the manager in Telegram.",
+    "de": "Fragen zu Kursen, Netzwerken, Bargeldabholung oder Kartenauszahlung? Öffnen Sie die Mini-App oder schreiben Sie dem Team.",
+    "fr": "Une question sur le taux, le réseau, les espèces ou la carte ? Ouvrez la mini-app ou écrivez au conseiller.",
+    "ru": "Вопросы по курсу, сети, наличным или карте? Откройте мини-приложение или напишите менеджеру в Telegram."
+  },
+  {
+    "en": "Lucky Exchange puts the estimate and request status in one place. Contact the manager for any questions about the manual AML wallet check.",
+    "de": "Lucky Exchange bündelt Schätzung und Anfrage-Status. Fragen zur manuellen AML-Wallet-Prüfung beantwortet das Team.",
+    "fr": "Lucky Exchange rassemble estimation et statut de demande. Contactez le conseiller pour toute question sur le contrôle AML manuel.",
+    "ru": "В Lucky Exchange собраны расчёт и статус заявки. По ручной AML-проверке кошелька и любым деталям можно написать менеджеру."
+  }
+]

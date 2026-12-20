@@ -1,0 +1,23 @@
+Terms of service
+Version {{VERSION}}
+
+1. Parties and purpose
+Operator: {{OPERATOR}}. Jurisdiction: {{JURISDICTION}}. Contact: {{EMAIL}}. These terms cover submission and review of exchange requests through Lucky Exchange. The app does not accept funds or execute exchanges.
+
+2. Requests
+Choose a pair, amount, network and method. Check the details and acknowledge these documents before submitting. A request is sent for review and does not itself create a completed exchange. You can cancel while the request is eligible for cancellation.
+
+3. Rates and terms
+The displayed rate is indicative. Before any operation, the parties must agree on the final amount, fees, network, validity period, payment and execution terms. Changes require your confirmation.
+
+4. Review
+Provide accurate information and verify the receiving address and network. The operator may request information through an appropriate secure channel for identity, source-of-funds or other risk-based checks. Never send passwords, seed phrases or card details in chat. A review status is not a guarantee of execution. An optional report from the external AML Rescan service is informational and does not replace the operator's review or guarantee exchange acceptance or execution.
+
+5. Cancellation and complaints
+Contact {{EMAIL}} for cancellation or complaints. Any applicable refund terms, timing and costs must be communicated before payment.
+
+6. Risks and disputes
+Digital asset prices may change. An incorrect address or network may cause irreversible loss. Disputes are handled under applicable law. Mandatory consumer rights remain unaffected.
+
+7. Acceptance
+Submitting a request with acceptance records the document version and acknowledgement of the privacy policy.

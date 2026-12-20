@@ -1,0 +1,218 @@
+[
+  {
+    "en": [
+      "An exchange, on your terms.",
+      "Crypto to card, cash or crypto. Start with a request and speak with our manager."
+    ],
+    "de": [
+      "Umtausch nach Ihren Wünschen.",
+      "Krypto per Karte, bar oder in andere Krypto tauschen. Senden Sie eine Anfrage und sprechen Sie mit dem Team."
+    ],
+    "fr": [
+      "Un échange selon vos besoins.",
+      "Crypto vers carte, espèces ou autre crypto. Envoyez une demande et parlez au conseiller."
+    ],
+    "ru": [
+      "Обмен под ваши задачи.",
+      "Крипта на карту, наличные или другую крипту. Отправьте заявку и обсудите детали с менеджером."
+    ]
+  },
+  {
+    "en": [
+      "Check the route first.",
+      "See the pair and an indicative amount before you send a request."
+    ],
+    "de": [
+      "Erst den Weg wählen.",
+      "Sehen Sie Paar und Richtbetrag, bevor Sie eine Anfrage senden."
+    ],
+    "fr": [
+      "Choisissez le parcours.",
+      "Consultez la paire et le montant indicatif avant votre demande."
+    ],
+    "ru": [
+      "Сначала выберите направление.",
+      "Посмотрите пару и ориентировочную сумму до отправки заявки."
+    ]
+  },
+  {
+    "en": [
+      "Three ways to exchange.",
+      "Crypto to card, crypto to cash, or crypto to crypto."
+    ],
+    "de": [
+      "Drei Umtauschwege.",
+      "Krypto gegen Kartenauszahlung, Bargeld oder andere Krypto tauschen."
+    ],
+    "fr": [
+      "Trois façons d’échanger.",
+      "Crypto vers carte, espèces ou une autre cryptomonnaie."
+    ],
+    "ru": [
+      "Три направления обмена.",
+      "Крипта на карту, крипта на наличные или обмен одной крипты на другую."
+    ]
+  },
+  {
+    "en": [
+      "Wallet AML review.",
+      "A manager manually checks the wallet before payment details are sent."
+    ],
+    "de": [
+      "AML-Prüfung der Wallet.",
+      "Das Team prüft die Wallet manuell, bevor Zahlungsdaten gesendet werden."
+    ],
+    "fr": [
+      "Contrôle AML du portefeuille.",
+      "Le conseiller vérifie manuellement le portefeuille avant l’envoi des modalités de paiement."
+    ],
+    "ru": [
+      "AML-проверка кошелька.",
+      "Оператор вручную проверит адрес до отправки реквизитов для оплаты."
+    ]
+  },
+  {
+    "en": [
+      "Wait for approval.",
+      "Do not send funds until the wallet review is approved and the manager confirms the details."
+    ],
+    "de": [
+      "Auf Freigabe warten.",
+      "Senden Sie kein Geld, bevor die Wallet-Prüfung bestätigt und die Zahlung abgestimmt ist."
+    ],
+    "fr": [
+      "Attendez la validation.",
+      "N’envoyez pas de fonds avant la validation du portefeuille et la confirmation du conseiller."
+    ],
+    "ru": [
+      "Дождитесь подтверждения.",
+      "Не переводите средства, пока оператор не подтвердит AML-проверку и условия."
+    ]
+  },
+  {
+    "en": [
+      "Talk to a manager.",
+      "Ask about rates, card payout, cash collection or the wallet AML check."
+    ],
+    "de": [
+      "Mit dem Team sprechen.",
+      "Fragen Sie zu Kursen, Kartenauszahlung, Bargeldabholung oder AML-Wallet-Prüfung."
+    ],
+    "fr": [
+      "Parlez au conseiller.",
+      "Posez vos questions sur le taux, la carte, les espèces ou le contrôle AML."
+    ],
+    "ru": [
+      "Напишите менеджеру.",
+      "Спросите про курс, карту, получение наличных или AML-проверку кошелька."
+    ]
+  },
+  {
+    "en": [
+      "Start with your wallet.",
+      "Enter the address you plan to send from. It is reviewed before payment."
+    ],
+    "de": [
+      "Mit Ihrer Wallet starten.",
+      "Geben Sie die Absenderadresse an. Sie wird vor der Zahlung geprüft."
+    ],
+    "fr": [
+      "Commencez par votre portefeuille.",
+      "Indiquez l’adresse d’envoi. Elle sera contrôlée avant le paiement."
+    ],
+    "ru": [
+      "Укажите кошелёк отправки.",
+      "Оператор проверит адрес до оплаты. Не отправляйте seed-фразу или приватный ключ."
+    ]
+  },
+  {
+    "en": [
+      "Follow every step.",
+      "Check the AML review and request status in the mini app."
+    ],
+    "de": [
+      "Jeden Schritt verfolgen.",
+      "Sehen Sie AML-Prüfung und Anfrage-Status in der Mini-App."
+    ],
+    "fr": [
+      "Suivez chaque étape.",
+      "Consultez le contrôle AML et le statut dans la mini-app."
+    ],
+    "ru": [
+      "Следите за статусом.",
+      "Проверка кошелька и этапы заявки отображаются в мини-приложении."
+    ]
+  },
+  {
+    "en": [
+      "Check the network.",
+      "Confirm the address and network before sending. A wrong network can mean lost funds."
+    ],
+    "de": [
+      "Netzwerk prüfen.",
+      "Bestätigen Sie Adresse und Netzwerk. Ein falsches Netzwerk kann zum Verlust führen."
+    ],
+    "fr": [
+      "Vérifiez le réseau.",
+      "Confirmez l’adresse et le réseau. Une erreur peut entraîner une perte."
+    ],
+    "ru": [
+      "Проверьте сеть и адрес.",
+      "Перед отправкой сверьте их внимательно. Ошибка может привести к потере средств."
+    ]
+  },
+  {
+    "en": [
+      "Cash or card payout.",
+      "Choose how you want to receive funds, then agree the details with the manager."
+    ],
+    "de": [
+      "Bargeld oder Karte.",
+      "Wählen Sie die Auszahlung und stimmen Sie die Details mit dem Team ab."
+    ],
+    "fr": [
+      "Espèces ou carte.",
+      "Choisissez le mode de réception et confirmez les détails avec le conseiller."
+    ],
+    "ru": [
+      "Наличные или карта.",
+      "Выберите способ получения и согласуйте детали с менеджером."
+    ]
+  },
+  {
+    "en": [
+      "Need to correct a detail?",
+      "Message the manager before payment. Wait for confirmed instructions before sending funds."
+    ],
+    "de": [
+      "Angabe korrigieren?",
+      "Schreiben Sie dem Team vor der Zahlung. Warten Sie auf bestätigte Anweisungen."
+    ],
+    "fr": [
+      "Une information à corriger ?",
+      "Écrivez au conseiller avant le paiement et attendez ses instructions confirmées."
+    ],
+    "ru": [
+      "Нужно исправить данные?",
+      "Напишите менеджеру до оплаты и дождитесь подтверждённых реквизитов."
+    ]
+  },
+  {
+    "en": [
+      "Ready to compare?",
+      "Open Lucky Exchange, calculate an estimate and ask the manager any questions."
+    ],
+    "de": [
+      "Bereit zum Vergleichen?",
+      "Schätzen Sie den Betrag und stellen Sie Ihre Fragen direkt an das Team."
+    ],
+    "fr": [
+      "Prêt à comparer ?",
+      "Calculez une estimation et posez vos questions directement au conseiller."
+    ],
+    "ru": [
+      "Готовы рассчитать обмен?",
+      "Откройте Lucky Exchange, проверьте сумму и задайте менеджеру любые вопросы."
+    ]
+  }
+]

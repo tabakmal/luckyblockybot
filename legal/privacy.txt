@@ -1,0 +1,22 @@
+Privacy policy
+Version {{VERSION}}
+
+1. Controller
+Controller: {{OPERATOR}}. Jurisdiction: {{JURISDICTION}}. Contact: {{EMAIL}}.
+
+2. Data
+Telegram provides an authenticated user ID and name when you use the app. Requests may include currency, amount, network, method, receiving address and tag. We record status changes, timestamps, document acceptance and support messages.
+
+3. Purposes
+Data is used to review requests, communicate, maintain history and record acceptance. The operator must establish the applicable legal basis for each purpose.
+
+4. Sharing and retention
+Telegram and the hosting provider may process data. Requests and messages are shared with authorised managers. The operator must specify recipients, processing locations, transfer safeguards and retention periods before launch. Do not send passwords, seed phrases or full card details.
+
+The mini app offers an optional link to the external AML Rescan website. Lucky Exchange does not automatically send request data to that site. If you enter a wallet address there, AML Rescan processes it under its own terms and privacy policy.
+
+5. Rights
+Contact {{EMAIL}} to request access, correction, deletion or other rights available under applicable law. Identity verification may be required.
+
+6. Updates
+New versions are published in the app. The operator will notify users of material changes and request acknowledgement where required.

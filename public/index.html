@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f3f0">
+<title>Lucky Exchange</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/i18n.js" defer></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
+  <symbol id="i-brand" viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="20" ry="9" transform="rotate(-42 24 24)"/><ellipse cx="24" cy="24" rx="20" ry="9" transform="rotate(42 24 24)"/></symbol>
+  <symbol id="i-exchange" viewBox="0 0 24 24"><path d="M4 8h15m-4-4 4 4-4 4M20 16H5m4-4-4 4 4 4"/></symbol>
+  <symbol id="i-orders" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
+  <symbol id="i-about" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
+  <symbol id="i-support" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 16 0v4a3 3 0 0 1-3 3h-3M4 12h3v6H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 1-2Zm16 0h-3v6h2a2 2 0 0 0 2-2v-2a2 2 0 0 0-1-2Z"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M8 4v16m-4-4 4 4 4-4M16 20V4m-4 4 4-4 4 4"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5M6 9a7 7 0 0 1 12-2l2 5M4 12l2 5a7 7 0 0 0 12-2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.8 6.4.9-4.6 4.5 1.1 6.3-5.7-3-5.7 3 1.1-6.3L2.8 9.7l6.4-.9Z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v5c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6Z"/><path d="m9 12 2 2 4-5"/></symbol>
+</svg>
+<div class="app-shell">
+  <aside class="sidebar">
+    <button class="brand" data-page="exchange" aria-label="Lucky Exchange, главная">
+      <svg class="brand-icon"><use href="#i-brand"/></svg><span>Lucky<span class="brand-sub">Exchange</span></span>
+    </button>
+    <div class="side-caption">РАБОЧЕЕ ПРОСТРАНСТВО</div>
+    <nav class="main-nav" aria-label="Навигация">
+      <button class="nav-item active" data-page="exchange"><svg><use href="#i-exchange"/></svg><span>Обмен</span></button>
+      <button class="nav-item" data-page="orders"><svg><use href="#i-orders"/></svg><span>Мои заявки</span></button>
+      <button class="nav-item" data-page="about"><svg><use href="#i-about"/></svg><span>О сервисе</span></button>
+      <button class="nav-item" data-page="support"><svg><use href="#i-support"/></svg><span>Поддержка</span></button>
+    </nav>
+    <div class="side-bottom">
+      <div class="side-art"><img src="/assets/orbits.png" alt=""><span>LUCKY STUDIO<br>ORBIT / 01</span></div>
+      <div class="legal-links"><button data-doc="privacy">Конфиденциальность</button><button data-doc="offer">Договор оферты</button></div>
+    </div>
+  </aside>
+  <div class="app-main">
+    <header class="app-header">
+      <div class="mobile-brand"><svg class="brand-icon"><use href="#i-brand"/></svg> Lucky Exchange</div>
+      <div class="breadcrumb"><span>Lucky Exchange</span><span class="crumb-slash">/</span><strong id="crumb">Обмен</strong></div>
+      <div class="header-actions"><div class="mode"><span class="mode-dot"></span> Заявки менеджеру</div>
+      <select id="languageSelect" class="language-select" aria-label="Language">
+        <option value="en">EN</option><option value="de">DE</option><option value="fr">FR</option><option value="ru">RU</option>
+      </select></div>
+    </header>
+    <main class="content">
+      <section id="page-exchange" class="page">
+        <div class="page-heading exchange-hero">
+          <div class="hero-copy"><div class="eyebrow"><span></span> LUCKY EXCHANGE</div><h1>Обмен валют<span class="accent">.</span></h1><p>Выберите направление и рассчитайте сумму.</p></div>
+          <div class="hero-art" aria-hidden="true"></div>
+        </div>
+        <div class="service-routes" role="group" aria-label="Выберите тип обмена">
+          <button type="button" class="service-route active" data-route="crypto-card" aria-pressed="true"><strong>Крипто → карта</strong><small>Продать криптовалюту и получить деньги на банковскую карту.</small></button>
+          <button type="button" class="service-route" data-route="crypto-crypto" aria-pressed="false"><strong>Крипто → крипто</strong><small>Обменять одну криптовалюту на другую.</small></button>
+          <button type="button" class="service-route" data-route="crypto-cash" aria-pressed="false"><strong>Крипто → наличные</strong><small>Обменять криптовалюту и получить наличные.</small></button>
+        </div>
+        <div class="aml-banner" role="note">
+          <div class="aml-banner-icon"><svg><use href="#i-shield"/></svg></div>
+          <div class="aml-banner-copy"><strong>Проверьте кошелёк, прежде чем отправлять</strong><p>Оценка внешнего AML-сервиса и отдельное решение оператора перед реквизитами.</p></div>
+          <button type="button" class="aml-banner-cta" data-page="aml">Проверить адрес <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <div class="dashboard">
+          <div class="exchange-panel">
+            <div class="panel-title"><div><span class="micro">01 / КАЛЬКУЛЯТОР</span><h2>Направление обмена</h2></div><svg class="panel-icon"><use href="#i-exchange"/></svg></div>
+            <div class="currency-field send-field">
+              <div class="field-top"><label for="amount">Вы отдаёте</label><span id="fromType" class="type-tag"></span></div>
+              <div class="value-row"><input id="amount" inputmode="decimal" autocomplete="off" placeholder="0" aria-label="Сумма отправки"><button id="fromButton" class="currency-picker"></button></div>
+              <div id="quick" class="quick"></div>
+            </div>
+            <div class="swap-wrap"><button id="swap" class="swap-btn" aria-label="Поменять валюты"><svg><use href="#i-swap"/></svg></button></div>
+            <div class="currency-field receive-field">
+              <div class="field-top"><span>Вы получаете</span><span id="toType" class="type-tag"></span></div>
+              <div class="value-row"><input id="result" inputmode="decimal" autocomplete="off" placeholder="0" aria-label="Желаемая сумма получения"><button id="toButton" class="currency-picker"></button></div>
+              <div class="receive-note">Можно изменить сумму получения</div>
+            </div>
+            <div class="quote-info">
+              <div class="quote-line"><span>Курс обмена</span><strong id="rate">—</strong></div>
+              <div class="quote-line"><span>Комиссия</span><strong id="fee">0,5%</strong></div>
+              <div class="quote-line"><span>Расчёт действителен</span><button id="refresh" class="refresh-btn"><svg><use href="#i-refresh"/></svg><span id="ttl">Обновить</span></button></div>
+            </div>
+            <button id="review" class="primary" disabled>Проверить заявку <svg><use href="#i-arrow"/></svg></button>
+            <p id="formMessage" class="form-message" role="status" aria-live="polite">Введите сумму для расчёта.</p>
+          </div>
+          <aside class="market-column">
+            <div class="market-card">
+              <div class="market-head"><span class="micro">02 / РЫНОК</span><span class="market-indicator">●</span></div>
+              <h2>Обзор рынка</h2>
+              <div id="marketTabs" class="market-tabs"></div>
+              <div class="market-price" id="marketPrice">—</div>
+              <div class="market-change" id="marketChange">Загрузка графика</div>
+              <div class="chart-wrap">
+                <svg id="chart" viewBox="0 0 320 135" preserveAspectRatio="none" role="img" aria-label="График цены">
+                  <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#8293ff" stop-opacity=".48"/><stop offset="1" stop-color="#8293ff" stop-opacity="0"/></linearGradient></defs>
+                  <path class="chart-grid" d="M0 20H320 M0 55H320 M0 90H320 M0 125H320"/>
+                  <path id="chartArea" fill="url(#chartFill)"/><path id="chartLine" fill="none" stroke="#aab6ff" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="market-foot"><div class="periods"><button data-days="1" class="selected">24h</button><button data-days="7">7d</button></div><span id="chartSource">Источник</span></div>
+            </div>
+            <div class="help-card">
+              <div class="help-icon"><svg><use href="#i-support"/></svg></div>
+              <div><span class="micro">ПОДДЕРЖКА</span><h3>Нужна помощь?</h3><p>Задайте вопрос по направлению или заявке.</p></div>
+              <button class="help-link" data-page="support">Связаться с менеджером <svg><use href="#i-arrow"/></svg></button>
+            </div>
+            <div class="notice"><svg><use href="#i-shield"/></svg><p>Заявка не переводит средства. Не отправляйте seed-фразы и данные карт.</p></div>
+          </aside>
+        </div>
+      </section>
+      <section id="page-aml" class="page" hidden>
+        <div class="page-heading"><div><div class="eyebrow"><span></span> WALLET SAFETY</div><h1>Проверьте кошелёк, прежде чем отправлять<span class="accent">.</span></h1><p>Предварительно оцените адрес в AML Rescan, затем дождитесь отдельной проверки оператора Lucky Exchange.</p></div></div>
+        <div class="aml-page-grid">
+          <article class="aml-provider-card">
+            <div class="aml-provider-meta"><span class="aml-badge">ВНЕШНИЙ СЕРВИС</span><span class="aml-free">3 проверки для новых пользователей</span></div>
+            <h2>Проверка адреса в AML Rescan</h2>
+            <p>Сторонний сервис анализирует публичный адрес и показывает оценку риска в процентах и категории, которые сам сервис считает подозрительными.</p>
+            <div class="aml-provider-points">
+              <div><span class="aml-point-icon">01</span><span><strong>Выберите сеть</strong><small>Ethereum, Tron, BNB Smart Chain или Solana</small></span></div>
+              <div><span class="aml-point-icon">02</span><span><strong>Вставьте адрес вручную</strong><small>На открытой странице доступна форма проверки адреса</small></span></div>
+              <div><span class="aml-point-icon">03</span><span><strong>Посмотрите результат</strong><small>Сервис показывает оценку риска от 0 до 100%</small></span></div>
+            </div>
+            <a class="primary aml-provider-link" href="https://get-check.me/?r=JiOb6Fw04sCc" target="_blank" rel="noopener noreferrer" data-external-aml>Перейти к AML Rescan <svg><use href="#i-arrow"/></svg></a>
+            <p class="aml-provider-footnote">На сайте AML Rescan указаны 3 бесплатные проверки для новых пользователей и платные пакеты. Тарифы, доступность и правила обработки данных определяет сторонний сервис.</p>
+          </article>
+          <article class="aml-human-card">
+            <div class="aml-human-icon"><svg><use href="#i-support"/></svg></div>
+            <span class="micro">РУЧНАЯ ПРОВЕРКА</span>
+            <h2>Заявку смотрит менеджер</h2>
+            <p>Отчёт AML Rescan не одобряет заявку автоматически. Оператор Lucky Exchange отдельно проверяет адрес до отправки реквизитов.</p>
+            <div class="aml-time"><svg><use href="#i-clock"/></svg><span>Обычно 3–10 минут</span></div>
+            <button type="button" class="secondary aml-manager-button" data-page="support">Задать вопрос менеджеру <svg><use href="#i-arrow"/></svg></button>
+          </article>
+        </div>
+        <div class="aml-risk-grid">
+          <article class="aml-risk-card"><span class="aml-risk-number">A</span><h3>Санкции и риск-факторы</h3><p>AML Rescan указывает среди факторов санкции, миксеры, украденные средства, дарк-маркеты и мошеннические источники. Полный список — на сайте сервиса.</p></article>
+          <article class="aml-risk-card"><span class="aml-risk-number">B</span><h3>История адреса</h3><p>По описанию AML Rescan, анализируются история кошелька и связанные с ним транзакции.</p></article>
+          <article class="aml-risk-card"><span class="aml-risk-number">C</span><h3>Оценка риска</h3><p>Сервис показывает риск в процентах. Это ориентир, а не гарантия принятия адреса биржей или успешного перевода.</p></article>
+        </div>
+        <div class="aml-safety-note"><svg><use href="#i-shield"/></svg><p>В форме AML Rescan адрес вводится вручную. Указывайте только публичный адрес кошелька. Никому не передавайте seed-фразу, приватный ключ или пароль и не отправляйте средства до подтверждения оператора.</p></div>
+        <button type="button" class="aml-back" data-page="exchange">← Вернуться к обмену</button>
+      </section>
+      <section id="page-orders" class="page" hidden>
+        <div class="page-heading"><div><div class="eyebrow"><span></span> ORDER HISTORY</div><h1>Мои заявки<span class="accent">.</span></h1><p>История и статусы ваших заявок.</p></div></div>
+        <div class="list-panel"><div class="order-tools"><div class="search-wrap"><svg><use href="#i-search"/></svg><input id="orderSearch" placeholder="Поиск по номеру или валюте" aria-label="Поиск заявок"></div><button id="reloadOrders" class="secondary" aria-label="Обновить заявки"><svg><use href="#i-refresh"/></svg></button></div><div class="filter-row" id="orderFilters"></div><div id="orderList"></div></div>
+      </section>
+      <section id="page-about" class="page" hidden>
+        <div class="page-heading"><div><div class="eyebrow"><span></span> LUCKY EXCHANGE</div><h1>О сервисе<span class="accent">.</span></h1><p>Информация о приложении и документах.</p></div></div>
+        <div class="about-panel"><img src="/assets/orbits.png" alt="Орбитальный знак Lucky Exchange"><div><h2>Lucky Exchange</h2><p>Крипта на карту, наличные или другую крипту. Оператор вручную проверит кошелёк отправки по AML до передачи реквизитов. Любые вопросы можно задать менеджеру.</p><p>Курс и условия операции подтверждает менеджер. Платежи в приложении не принимаются.</p></div></div>
+        <div class="list-panel doc-links"><h2>Документы</h2><button data-doc="privacy">Политика конфиденциальности <svg><use href="#i-arrow"/></svg></button><button data-doc="offer">Договор оферты <svg><use href="#i-arrow"/></svg></button></div>
+      </section>
+      <section id="page-support" class="page" hidden>
+        <div class="page-heading"><div><div class="eyebrow"><span></span> SUPPORT DESK</div><h1>Поддержка<span class="accent">.</span></h1><p>Напишите менеджеру по заявке или направлению обмена.</p></div></div>
+        <form id="supportForm" class="list-panel support-form"><h2>Новое обращение</h2><label for="supportText">Сообщение</label><textarea id="supportText" minlength="3" maxlength="1500" required placeholder="Опишите ваш вопрос"></textarea><div class="hint">Не указывайте пароли, seed-фразы и полные данные карт.</div><button class="primary" type="submit">Отправить <svg><use href="#i-arrow"/></svg></button><p id="supportMessage" role="status"></p></form>
+      </section>
+    </main>
+  </div>
+</div>
+<nav class="bottom-nav" aria-label="Мобильная навигация">
+  <button class="active" data-page="exchange"><svg><use href="#i-exchange"/></svg>Обмен</button>
+  <button data-page="orders"><svg><use href="#i-orders"/></svg>Заявки</button>
+  <button data-page="about"><svg><use href="#i-about"/></svg>О нас</button>
+  <button data-page="support"><svg><use href="#i-support"/></svg>Помощь</button>
+</nav>
+<dialog id="modal"><div class="sheet-head"><div><span class="micro" id="modalKicker">LUCKY EXCHANGE</span><h2 id="modalTitle"></h2></div><button id="closeModal" aria-label="Закрыть"><svg><use href="#i-close"/></svg></button></div><div id="modalBody"></div></dialog>
+</body>
+</html>
+
