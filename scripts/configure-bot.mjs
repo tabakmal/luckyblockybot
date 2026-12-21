@@ -24,6 +24,23 @@ if (expected && me.username?.toLowerCase()!==expected) {
   console.warn('BOT_TOKEN belongs to @'+(me.username||'unknown')+'; expected @'+expected+'. Profile not changed.');
   process.exit(0);
 }
+if (config.exchangeEnabled && !isRedirect) {
+  const activeDescriptions={
+    en:'Welcome to Lucky Exchange.\n\nExchange cryptocurrency and traditional currencies in a few simple steps. Choose a currency pair, review the indicative rate and send your request. Our exchange team will confirm availability and the final terms.',
+    de:'Willkommen bei Lucky Exchange. Tauschen Sie Kryptowährungen und traditionelle Währungen in wenigen Schritten. Wählen Sie ein Währungspaar, prüfen Sie den Richtkurs und senden Sie Ihre Anfrage. Unser Team bestätigt Verfügbarkeit und endgültige Bedingungen.',
+    fr:'Bienvenue chez Lucky Exchange. Échangez des cryptomonnaies et des devises traditionnelles en quelques étapes. Choisissez une paire, consultez le taux indicatif et envoyez votre demande. Notre équipe confirmera la disponibilité et les conditions finales.',
+    ru:'Добро пожаловать в Lucky Exchange. Обменивайте криптовалюты и традиционные валюты в несколько шагов. Выберите пару, проверьте ориентировочный курс и отправьте заявку. Команда подтвердит доступность и окончательные условия.'
+  };
+  for (const lang of ['',...new Set(languages)]) {
+    const locale=lang?{language_code:lang}:{};
+    await call('setMyDescription',{description:activeDescriptions[lang||'en'],...locale});
+    await call('setMyCommands',{commands:commandsFor(lang||'en'),...locale});
+    await new Promise(r=>setTimeout(r,1200));
+  }
+  await call('setChatMenuButton',{menu_button:{type:'web_app',text:'Open exchange',web_app:{url:config.url}}});
+  console.log('Active exchange description and commands updated.');
+  process.exit(0);
+}
 const langs=['',...new Set(languages)];
 for (const lang of langs) {
   const locale=lang?{language_code:lang}:{};
