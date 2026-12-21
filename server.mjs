@@ -275,6 +275,20 @@ async function sendLongText(chat,text) {
   return result;
 }
 async function send(chat,text,extra={}) { return telegram('sendMessage',{chat_id:chat,text,...extra}); }
+let broadcastActive=false;
+const broadcastPause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function broadcastCopy(sourceChat,messageId,recipients,adminChatId) {
+  let sent=0,failed=0;
+  for (const recipient of recipients) {
+    try {
+      await telegram('copyMessage',{chat_id:recipient,from_chat_id:sourceChat,message_id:messageId});
+      sent++;
+    } catch { failed++; }
+    await broadcastPause(45);
+  }
+  broadcastActive=false;
+  await send(adminChatId,'Рассылка завершена. Доставлено: '+sent+'. Не доставлено: '+failed+'.').catch(()=>{});
+}
 async function managerAllowed(chat,uid,allowedChat=config.manager) {
   if (!allowedChat || chat!==allowedChat) return false;
   if (chat===uid) return true;
@@ -315,6 +329,21 @@ async function handleUpdate(u) {
     if (!target || !/^-?[1-9]\d{0,15}$/.test(target) || extra.length) return send(chat,'Usage: /setmanager TELEGRAM_CHAT_ID\nCurrent contact: '+(config.manager||'—'));
     db.managerChatId=target;save();config.manager=target;
     return send(chat,'Manager contact updated: '+target);
+  }
+  if (cmd==='broadcast') {
+    if (!await managerAllowed(chat,uid,adminChat)) return;
+    const creative=m.reply_to_message;
+    if (!creative || !(creative.photo?.length || creative.video || creative.animation || creative.document)) {
+      return send(chat,'Чтобы отправить креатив всем, пришлите его фото/видео в этот чат и ответьте на него командой /broadcast.');
+    }
+    if (broadcastActive) return send(chat,'Рассылка уже выполняется. Дождитесь отчёта.');
+    const recipients=[...new Set([...Object.keys(db.languages),...db.orders.map(order=>String(order.userId))])]
+      .filter(id=>/^\d+$/.test(id));
+    if (!recipients.length) return send(chat,'Пока нет пользователей, которые запускали бота.');
+    broadcastActive=true;
+    await send(chat,'Рассылка креатива началась. Получателей: '+recipients.length+'.');
+    void broadcastCopy(chat,creative.message_id,recipients,chat);
+    return;
   }
   if (chat===config.manager && ['status','aml'].includes(cmd)) {
     if (!await managerAllowed(chat,uid)) return;
@@ -462,6 +491,11 @@ server.listen(config.port,config.host,()=>{
       if (expected && me.username?.toLowerCase()!==expected) {
         console.warn('Bot polling disabled: BOT_TOKEN belongs to @'+(me.username||'unknown')+'. Expected @'+expected+'.');
         return;
+      }
+      for (const lang of ['','en','de','fr','ru']) {
+        try { await telegram('setMyCommands',{commands:commandsFor(lang||'en'),...(lang?{language_code:lang}:{})}); }
+        catch { console.error('Could not update Telegram commands for '+(lang||'default')); }
+        await new Promise(r=>setTimeout(r,900));
       }
       poll();setInterval(flush,3000).unref();
     }).catch(()=>console.error('Bot polling disabled: could not verify BOT_TOKEN.'));
