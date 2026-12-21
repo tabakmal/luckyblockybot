@@ -1,0 +1,92 @@
+[
+  {
+    "en": "Exchange crypto in a few steps. Choose a route, enter an amount and send a request for review.",
+    "de": "Tauschen Sie Krypto in wenigen Schritten. Wählen Sie eine Richtung, geben Sie den Betrag ein und senden Sie Ihre Anfrage zur Prüfung.",
+    "fr": "Échangez des cryptos en quelques étapes. Choisissez un mode, indiquez le montant et envoyez votre demande pour examen.",
+    "ru": "Обменяйте криптовалюту за несколько шагов. Выберите направление, укажите сумму и отправьте заявку на рассмотрение."
+  },
+  {
+    "en": "Crypto to card, cash or another cryptocurrency. Review the available route in the mini app.",
+    "de": "Krypto auf Karte, Bargeld oder in eine andere Kryptowährung. Prüfen Sie die verfügbaren Wege in der Mini-App.",
+    "fr": "Crypto vers carte, espèces ou une autre cryptomonnaie. Consultez les options dans la mini-app.",
+    "ru": "Криптовалюта на карту, наличные или другую криптовалюту. Посмотрите доступные направления в мини-приложении."
+  },
+  {
+    "en": "Sending-wallet AML review is completed manually by the operator before payment instructions are shared.",
+    "de": "Die AML-Prüfung der Absender-Wallet erfolgt manuell durch den Operator, bevor Zahlungsanweisungen gesendet werden.",
+    "fr": "L’opérateur vérifie manuellement le portefeuille d’envoi avant de transmettre les instructions de paiement.",
+    "ru": "Оператор вручную проверяет кошелёк отправки по AML до отправки платёжных инструкций."
+  },
+  {
+    "en": "Please wait for the wallet review and the manager’s confirmed instructions before sending funds.",
+    "de": "Warten Sie die Wallet-Prüfung und die bestätigten Anweisungen des Managers ab, bevor Sie Geld senden.",
+    "fr": "Attendez la vérification du portefeuille et les instructions confirmées du conseiller avant tout envoi.",
+    "ru": "Дождитесь проверки кошелька и подтверждённых инструкций менеджера, прежде чем переводить средства."
+  },
+  {
+    "en": "The rate shown in the mini app is indicative. The manager confirms availability and final terms for each request.",
+    "de": "Der Kurs in der Mini-App ist ein Richtwert. Der Manager bestätigt Verfügbarkeit und endgültige Bedingungen für jede Anfrage.",
+    "fr": "Le taux affiché dans la mini-app est indicatif. Le conseiller confirme la disponibilité et les conditions finales.",
+    "ru": "Курс в мини-приложении ориентировочный. Менеджер подтвердит доступность направления и окончательные условия."
+  },
+  {
+    "en": "Check the asset and network carefully before you submit a request. Network mistakes can make funds unrecoverable.",
+    "de": "Prüfen Sie Asset und Netzwerk vor dem Absenden sorgfältig. Fehler beim Netzwerk können zum Verlust der Mittel führen.",
+    "fr": "Vérifiez attentivement l’actif et le réseau avant d’envoyer votre demande. Une erreur peut entraîner la perte des fonds.",
+    "ru": "Перед отправкой заявки внимательно проверьте валюту и сеть. Ошибка в сети может привести к потере средств."
+  },
+  {
+    "en": "Need a card payout? Add the requested details in the app and wait for the operator to confirm the next step.",
+    "de": "Auszahlung auf eine Karte? Geben Sie die angefragten Daten in der App ein und warten Sie auf die Bestätigung des Operators.",
+    "fr": "Besoin d’un versement sur carte ? Indiquez les informations demandées dans l’application et attendez la confirmation.",
+    "ru": "Нужна выплата на карту? Укажите запрошенные данные в приложении и дождитесь подтверждения менеджера."
+  },
+  {
+    "en": "Crypto-to-crypto requests are available for supported assets and networks. Check the pair before submitting.",
+    "de": "Krypto-zu-Krypto-Anfragen sind für unterstützte Assets und Netzwerke verfügbar. Prüfen Sie das Paar vor dem Absenden.",
+    "fr": "Les échanges crypto-crypto sont possibles pour les actifs et réseaux pris en charge. Vérifiez la paire avant l’envoi.",
+    "ru": "Доступен обмен криптовалют между поддерживаемыми активами и сетями. Проверьте пару перед отправкой заявки."
+  },
+  {
+    "en": "Choose the receiving option and submit your request. The exchange team will review the details with you.",
+    "de": "Wählen Sie die Empfangsoption und senden Sie Ihre Anfrage. Das Team prüft die Details mit Ihnen.",
+    "fr": "Choisissez le mode de réception et envoyez votre demande. L’équipe examinera les détails avec vous.",
+    "ru": "Выберите способ получения и отправьте заявку. Команда обменника проверит детали вместе с вами."
+  },
+  {
+    "en": "Cash exchange requests depend on location and availability. Add your city so the manager can confirm the details.",
+    "de": "Bargeldanfragen hängen von Ort und Verfügbarkeit ab. Geben Sie Ihre Stadt an, damit der Manager die Details bestätigen kann.",
+    "fr": "Les demandes en espèces dépendent du lieu et de la disponibilité. Indiquez votre ville pour confirmer les détails.",
+    "ru": "Обмен на наличные зависит от города и доступности. Укажите город, чтобы менеджер подтвердил детали."
+  },
+  {
+    "en": "Questions about a wallet check, network or payout? Message the manager before making a transfer.",
+    "de": "Fragen zur Wallet-Prüfung, zum Netzwerk oder zur Auszahlung? Schreiben Sie dem Manager vor einer Überweisung.",
+    "fr": "Une question sur le contrôle du portefeuille, le réseau ou le paiement ? Écrivez au conseiller avant le transfert.",
+    "ru": "Есть вопросы по AML-проверке, сети или выплате? Напишите менеджеру до перевода."
+  },
+  {
+    "en": "Follow your request status in the mini app. The operator will update you after reviewing the wallet and details.",
+    "de": "Verfolgen Sie den Status Ihrer Anfrage in der Mini-App. Nach der Prüfung von Wallet und Angaben informiert Sie der Operator.",
+    "fr": "Suivez le statut de votre demande dans la mini-app. Le conseiller vous informera après l’examen du portefeuille et des détails.",
+    "ru": "Следите за статусом заявки в мини-приложении. Оператор сообщит результат после проверки кошелька и данных."
+  },
+  {
+    "en": "An AML review is a risk check and does not guarantee that a bank or exchange will accept a transfer.",
+    "de": "Eine AML-Prüfung ist eine Risikoeinschätzung und garantiert nicht, dass eine Bank oder Börse eine Überweisung annimmt.",
+    "fr": "Un contrôle AML évalue le risque et ne garantit pas qu’une banque ou une plateforme acceptera le transfert.",
+    "ru": "AML-проверка оценивает риски, но не гарантирует, что банк или биржа примет перевод."
+  },
+  {
+    "en": "Share only your wallet address when requested. Never send a seed phrase, password or private key.",
+    "de": "Teilen Sie nur Ihre Wallet-Adresse, wenn sie angefragt wird. Senden Sie niemals Seed-Phrase, Passwort oder privaten Schlüssel.",
+    "fr": "Ne partagez que l’adresse du portefeuille si elle est demandée. N’envoyez jamais de phrase de récupération, mot de passe ou clé privée.",
+    "ru": "Если потребуется, сообщайте только адрес кошелька. Никому не отправляйте seed-фразу, пароль или приватный ключ."
+  },
+  {
+    "en": "Ready to start? Open the mini app, check the pair and send a request. Final terms are confirmed by the manager.",
+    "de": "Bereit? Öffnen Sie die Mini-App, prüfen Sie das Paar und senden Sie eine Anfrage. Der Manager bestätigt die endgültigen Bedingungen.",
+    "fr": "Prêt à commencer ? Ouvrez la mini-app, vérifiez la paire et envoyez une demande. Le conseiller confirmera les conditions.",
+    "ru": "Готовы начать? Откройте мини-приложение, проверьте валютную пару и отправьте заявку. Итоговые условия подтвердит менеджер."
+  }
+]
