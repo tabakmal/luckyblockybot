@@ -23,6 +23,8 @@ mkdirSync(dataDir,{recursive:true,mode:0o700});
 const dbPath=path.join(dataDir,'store.json');
 const db=existsSync(dbPath)?JSON.parse(readFileSync(dbPath,'utf8')):{orders:[],consents:[],outbox:[],routes:{}};
 db.languages ||= {};
+const adminChat=config.manager;
+if (typeof db.managerChatId==='string' && /^-?[1-9]\d{0,15}$/.test(db.managerChatId)) config.manager=db.managerChatId;
 function save() {
   writeFileSync(dbPath+'.tmp',JSON.stringify(db,null,2),{mode:0o600});
   renameSync(dbPath+'.tmp',dbPath);
@@ -273,8 +275,8 @@ async function sendLongText(chat,text) {
   return result;
 }
 async function send(chat,text,extra={}) { return telegram('sendMessage',{chat_id:chat,text,...extra}); }
-async function managerAllowed(chat,uid) {
-  if (!config.manager || chat!==config.manager) return false;
+async function managerAllowed(chat,uid,allowedChat=config.manager) {
+  if (!allowedChat || chat!==allowedChat) return false;
   if (chat===uid) return true;
   if (!chat.startsWith('-')) return false;
   try {
@@ -307,6 +309,13 @@ async function handleUpdate(u) {
   const uid=String(m.from.id), chat=String(m.chat.id), cmd=m.text.match(/^\/(\w+)(?:@\w+)?(?:\s|$)/)?.[1];
   const lang=userLanguage(uid,m.from.language_code), copy=botCopy[lang];
   if (process.env.BOT_MODE==='redirect' && cmd==='start') return send(chat,'our bot @lucky_exch_bot_bot\nour bot @lucky_exch_bot_bot\nour bot @lucky_exch_bot_bot');
+  if (cmd==='setmanager') {
+    if (!await managerAllowed(chat,uid,adminChat)) return;
+    const [,target,...extra]=m.text.trim().split(/\s+/);
+    if (!target || !/^-?[1-9]\d{0,15}$/.test(target) || extra.length) return send(chat,'Usage: /setmanager TELEGRAM_CHAT_ID\nCurrent contact: '+(config.manager||'—'));
+    db.managerChatId=target;save();config.manager=target;
+    return send(chat,'Manager contact updated: '+target);
+  }
   if (chat===config.manager && ['status','aml'].includes(cmd)) {
     if (!await managerAllowed(chat,uid)) return;
     const [,orderId,value]=m.text.trim().split(/\s+/);
@@ -451,7 +460,7 @@ server.listen(config.port,config.host,()=>{
     telegram('getMe').then(me=>{
       const expected=(process.env.BOT_EXPECTED_USERNAME||'').replace(/^@/,'').toLowerCase();
       if (expected && me.username?.toLowerCase()!==expected) {
-        console.warn('Bot polling disabled: BOT_TOKEN belongs to @'+(me.username||'unknown')+'. Expected @lucky_exchange_info_bot_bot.');
+        console.warn('Bot polling disabled: BOT_TOKEN belongs to @'+(me.username||'unknown')+'. Expected @'+expected+'.');
         return;
       }
       poll();setInterval(flush,3000).unref();
