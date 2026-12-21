@@ -22,6 +22,8 @@ const dataDir=process.env.DATA_DIR?path.resolve(process.env.DATA_DIR):path.join(
 mkdirSync(dataDir,{recursive:true,mode:0o700});
 const dbPath=path.join(dataDir,'store.json');
 const db=existsSync(dbPath)?JSON.parse(readFileSync(dbPath,'utf8')):{orders:[],consents:[],outbox:[],routes:{}};
+const creativeAssets=JSON.parse(readFileSync(path.join(root,'creative','broadcast-assets.json'),'utf8'));
+const creativeCaptions=JSON.parse(readFileSync(path.join(root,'creative','broadcast-captions.json'),'utf8'));
 db.languages ||= {};
 const adminChat=config.manager;
 if (typeof db.managerChatId==='string' && /^-?[1-9]\d{0,15}$/.test(db.managerChatId)) config.manager=db.managerChatId;
@@ -277,17 +279,40 @@ async function sendLongText(chat,text) {
 async function send(chat,text,extra={}) { return telegram('sendMessage',{chat_id:chat,text,...extra}); }
 let broadcastActive=false;
 const broadcastPause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
-async function broadcastCopy(sourceChat,messageId,recipients,adminChatId) {
+const creativeButton={en:'Open mini app',de:'Mini-App öffnen',fr:'Ouvrir la mini-app',ru:'Открыть мини-приложение'};
+async function sendCreativePhoto(chat,index,lang) {
+  const selected=language(lang), image=creativeAssets[String(index)], caption=creativeCaptions[index-1]?.[selected];
+  if (!image || !caption) throw Error('Creative is unavailable');
+  const form=new FormData();
+  form.set('chat_id',String(chat));
+  form.set('photo',new Blob([Buffer.from(image,'base64')],{type:'image/jpeg'}),'lucky-creative-'+index+'.jpg');
+  form.set('caption',caption);
+  form.set('reply_markup',JSON.stringify({inline_keyboard:[[{text:creativeButton[selected],web_app:{url:config.url}}]]}));
+  const response=await fetch('https://api.telegram.org/bot'+config.token+'/sendPhoto',{method:'POST',body:form,signal:AbortSignal.timeout(20000)});
+  const result=await response.json();
+  if (!result.ok) throw Error(result.description||'Telegram photo delivery failed');
+  return result.result;
+}
+async function sendCreativeBroadcast(index,recipients,adminChatId) {
   let sent=0,failed=0;
-  for (const recipient of recipients) {
-    try {
-      await telegram('copyMessage',{chat_id:recipient,from_chat_id:sourceChat,message_id:messageId});
-      sent++;
-    } catch { failed++; }
-    await broadcastPause(45);
-  }
-  broadcastActive=false;
-  await send(adminChatId,'Рассылка завершена. Доставлено: '+sent+'. Не доставлено: '+failed+'.').catch(()=>{});
+  try {
+    for (const recipient of recipients) {
+      const prior=db.orders.find(order=>String(order.userId)===recipient);
+      const lang=language(db.languages[recipient]||prior?.language||'en');
+      try {
+        try { await sendCreativePhoto(recipient,index,lang); }
+        catch (error) {
+          const retry=Number(String(error?.message||'').match(/retry after (\d+)/i)?.[1]||0);
+          if (!retry) throw error;
+          await broadcastPause((retry+1)*1000);
+          await sendCreativePhoto(recipient,index,lang);
+        }
+        sent++;
+      } catch { failed++; }
+      await broadcastPause(100);
+    }
+  } finally { broadcastActive=false; }
+  await send(adminChatId,'Креатив #'+index+' отправлен. Доставлено: '+sent+'. Не доставлено: '+failed+'.').catch(()=>{});
 }
 async function managerAllowed(chat,uid,allowedChat=config.manager) {
   if (!allowedChat || chat!==allowedChat) return false;
@@ -330,19 +355,18 @@ async function handleUpdate(u) {
     db.managerChatId=target;save();config.manager=target;
     return send(chat,'Manager contact updated: '+target);
   }
-  if (cmd==='broadcast') {
+  if (cmd==='creative') {
     if (!await managerAllowed(chat,uid,adminChat)) return;
-    const creative=m.reply_to_message;
-    if (!creative || !(creative.photo?.length || creative.video || creative.animation || creative.document)) {
-      return send(chat,'Чтобы отправить креатив всем, пришлите его фото/видео в этот чат и ответьте на него командой /broadcast.');
-    }
+    const [,number,...extra]=m.text.trim().split(/\s+/);
+    const index=Number(number);
+    if (!number || extra.length || !Number.isInteger(index) || index<1 || index>15) return send(chat,'Использование: /creative 1 ... /creative 15');
     if (broadcastActive) return send(chat,'Рассылка уже выполняется. Дождитесь отчёта.');
     const recipients=[...new Set([...Object.keys(db.languages),...db.orders.map(order=>String(order.userId))])]
       .filter(id=>/^\d+$/.test(id));
     if (!recipients.length) return send(chat,'Пока нет пользователей, которые запускали бота.');
     broadcastActive=true;
-    await send(chat,'Рассылка креатива началась. Получателей: '+recipients.length+'.');
-    void broadcastCopy(chat,creative.message_id,recipients,chat);
+    await send(chat,'Началась рассылка креатива #'+index+'. Получателей: '+recipients.length+'.');
+    void sendCreativeBroadcast(index,recipients,chat);
     return;
   }
   if (chat===config.manager && ['status','aml'].includes(cmd)) {
