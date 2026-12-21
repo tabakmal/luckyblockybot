@@ -99,5 +99,5 @@ export const commandNames=['start','help','exchange','orders','manager','support
 export const commandsFor=lang=>[
   ...commandNames.map((command,i)=>({command,description:botCopy[language(lang)].command[i]})),
   {command:'setmanager',description:({en:'Admin: change manager chat ID',de:'Admin: Manager-Chat-ID ändern',fr:'Admin : modifier le chat du responsable',ru:'Админ: сменить ID менеджера'})[language(lang)]},
-  {command:'broadcast',description:({en:'Admin: send a replied creative to users',de:'Admin: beantwortetes Motiv an Nutzer senden',fr:'Admin : envoyer le visuel en réponse aux utilisateurs',ru:'Админ: разослать креатив пользователям'})[language(lang)]}
+  {command:'creative',description:({en:'Admin: broadcast creative 1–15',de:'Admin: Motiv 1–15 senden',fr:'Admin : diffuser le visuel 1–15',ru:'Админ: разослать креатив 1–15'})[language(lang)]}
 ];
