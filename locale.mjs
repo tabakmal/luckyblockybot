@@ -96,4 +96,7 @@ export const botCopy={
     short:'Обмен криптовалют · Заявки оператору'}
 };
 export const commandNames=['start','help','exchange','orders','manager','support','about','privacy','offer','consent','language'];
-export const commandsFor=lang=>commandNames.map((command,i)=>({command,description:botCopy[language(lang)].command[i]}));
+export const commandsFor=lang=>[
+  ...commandNames.map((command,i)=>({command,description:botCopy[language(lang)].command[i]})),
+  {command:'setmanager',description:({en:'Admin: change manager chat ID',de:'Admin: Manager-Chat-ID ändern',fr:'Admin : modifier le chat du responsable',ru:'Админ: сменить ID менеджера'})[language(lang)]}
+];
