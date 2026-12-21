@@ -98,5 +98,6 @@ export const botCopy={
 export const commandNames=['start','help','exchange','orders','manager','support','about','privacy','offer','consent','language'];
 export const commandsFor=lang=>[
   ...commandNames.map((command,i)=>({command,description:botCopy[language(lang)].command[i]})),
-  {command:'setmanager',description:({en:'Admin: change manager chat ID',de:'Admin: Manager-Chat-ID ändern',fr:'Admin : modifier le chat du responsable',ru:'Админ: сменить ID менеджера'})[language(lang)]}
+  {command:'setmanager',description:({en:'Admin: change manager chat ID',de:'Admin: Manager-Chat-ID ändern',fr:'Admin : modifier le chat du responsable',ru:'Админ: сменить ID менеджера'})[language(lang)]},
+  {command:'broadcast',description:({en:'Admin: send a replied creative to users',de:'Admin: beantwortetes Motiv an Nutzer senden',fr:'Admin : envoyer le visuel en réponse aux utilisateurs',ru:'Админ: разослать креатив пользователям'})[language(lang)]}
 ];
