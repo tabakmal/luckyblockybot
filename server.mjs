@@ -486,7 +486,7 @@ setInterval(expirePayments,15000).unref();
 server.listen(config.port,config.host,()=>{
   console.log('Lucky Exchange: http://'+config.host+':'+server.address().port);
   if (config.token) {
-    telegram('getMe').then(me=>{
+    telegram('getMe').then(async me=>{
       const expected=(process.env.BOT_EXPECTED_USERNAME||'').replace(/^@/,'').toLowerCase();
       if (expected && me.username?.toLowerCase()!==expected) {
         console.warn('Bot polling disabled: BOT_TOKEN belongs to @'+(me.username||'unknown')+'. Expected @'+expected+'.');
