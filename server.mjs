@@ -287,8 +287,8 @@ async function send(chat,text,extra={}) { return telegram('sendMessage',{chat_id
 let broadcastActive=false;
 const broadcastPause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 const creativeButton={en:'Open mini app',de:'Mini-App öffnen',fr:'Ouvrir la mini-app',ru:'Открыть мини-приложение'};
-async const creativeManagerButton={en:'Message manager',de:'Manager kontaktieren',fr:'Contacter le conseiller',ru:'Написать менеджеру'};
-function sendCreativePhoto(chat,index,lang) {
+const creativeManagerButton={en:'Message manager',de:'Manager kontaktieren',fr:'Contacter le conseiller',ru:'Написать менеджеру'};
+async function sendCreativePhoto(chat,index,lang) {
   const selected=language(lang), image=creativeAssets[String(index)], caption=creativeCaptions[index-1]?.[selected];
   if (!image || !caption) throw Error('Creative is unavailable');
   const form=new FormData();
