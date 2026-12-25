@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1ebe2">
+  <meta name="description" content="Lucky Exchange — order wallet AML screening or request a crypto exchange.">
+  <title>Lucky Exchange — Wallet screening & exchange</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="brand-mark" viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="20" ry="9" transform="rotate(-42 24 24)"/><ellipse cx="24" cy="24" rx="20" ry="9" transform="rotate(42 24 24)"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v5c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6Z"/><path d="m9 12 2 2 4-5"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h15m-4-4 4 4-4 4M20 16H5m4-4-4 4 4 4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
+
+<div id="publicSite">
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Lucky Exchange"><svg class="brand-mark"><use href="#brand-mark"/></svg><span>Lucky <b>Exchange</b></span></a>
+    <nav class="main-nav"><a href="#screening" data-i18n="navScreening">AML screening</a><a href="#exchange" data-i18n="navExchange">Exchange</a><a href="#how" data-i18n="navHow">How it works</a><a href="#faq" data-i18n="navFaq">FAQ</a></nav>
+    <div class="header-actions">
+      <label class="language-control"><span class="sr-only" data-i18n="language">Language</span><select id="languageSelect"><option value="en">EN</option><option value="de">DE</option><option value="fr">FR</option><option value="ru">RU</option></select></label>
+      <button class="operator-link" id="openAdmin"><svg><use href="#i-lock"/></svg><span data-i18n="operator">Operator</span></button>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Menu"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">WALLET SCREENING · LUCKY EXCHANGE</span></div>
+        <h1 data-i18n="heroTitle">Know your wallet before you send.</h1>
+        <p class="hero-subtitle" data-i18n="heroText">Order a paid AML screening for a public crypto address, then arrange your exchange with a real operator.</p>
+        <div class="hero-links"><a class="text-link" href="#screening"><span data-i18n="heroPrimary">Check a wallet</span><svg><use href="#i-arrow"/></svg></a><a class="quiet-link" href="#exchange" data-i18n="heroSecondary">Explore exchange options</a></div>
+        <div class="hero-note"><span class="live-dot"></span><span data-i18n="heroNote">Manual operator review · no seed phrase required</span></div>
+      </div>
+      <div class="hero-stage" aria-label="Lucky Exchange orbit symbol">
+        <div class="stage-grid"></div>
+        <svg class="orbit-art" viewBox="0 0 520 470" aria-hidden="true">
+          <defs>
+            <linearGradient id="blueRing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8299ff"/><stop offset=".27" stop-color="#1838ce"/><stop offset=".53" stop-color="#235cf1"/><stop offset=".78" stop-color="#101f80"/><stop offset="1" stop-color="#6b7bff"/></linearGradient>
+            <linearGradient id="violetRing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0e8ff"/><stop offset=".24" stop-color="#bca0e9"/><stop offset=".55" stop-color="#f4e9ff"/><stop offset=".78" stop-color="#9274cc"/><stop offset="1" stop-color="#e0d2ff"/></linearGradient>
+            <radialGradient id="podium" cx=".42" cy=".28" r=".8"><stop stop-color="#fffdf8"/><stop offset=".7" stop-color="#e8e0d5"/><stop offset="1" stop-color="#cfc5b7"/></radialGradient>
+          </defs>
+          <ellipse cx="266" cy="425" rx="191" ry="23" fill="#3a2e58" opacity=".09"/>
+          <path d="M86 355c0-20 78-36 174-36s174 16 174 36v55c0 20-78 36-174 36S86 430 86 410z" fill="url(#podium)"/>
+          <ellipse cx="260" cy="355" rx="174" ry="36" fill="#faf7f1" stroke="#e5ddd2"/>
+          <g filter="drop-shadow(0 15px 12px rgba(31,27,60,.18))">
+            <ellipse cx="260" cy="225" rx="156" ry="74" transform="rotate(-47 260 225)" fill="none" stroke="url(#violetRing)" stroke-width="45"/>
+            <ellipse cx="266" cy="223" rx="154" ry="72" transform="rotate(43 266 223)" fill="none" stroke="url(#blueRing)" stroke-width="46"/>
+            <path d="M123 134c23-25 52-42 84-48M337 113c16 8 29 20 40 36M391 279c-9 23-23 43-42 58" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".67"/>
+          </g>
+        </svg>
+        <div class="stage-index"><span>LUCKY / ORBIT</span><span>01 — 04</span></div>
+        <div class="stage-caption"><b data-i18n="stageLineOne">Screen first.</b><span data-i18n="stageLineTwo">Move with clarity.</span></div>
+      </div>
+    </section>
+
+    <section class="screening-section section-wrap" id="screening">
+      <div class="section-heading"><div><div class="eyebrow dark"><span class="eyebrow-line"></span><span data-i18n="screenEyebrow">THE FIRST STEP</span></div><h2 data-i18n="screenTitle">A clearer view of your wallet.</h2><p data-i18n="screenIntro">Order a paid AML check before an exchange. We review the public address and send the report to your email.</p></div><div class="screening-meta"><span class="meta-label" data-i18n="servicePrice">SCREENING FEE</span><strong id="screeningPrice">€9.90</strong><small data-i18n="perAddress">per address · one-time</small></div></div>
+      <div class="screening-layout">
+        <form id="amlForm" class="screen-card">
+          <div class="card-topline"><span><svg><use href="#i-shield"/></svg><b data-i18n="screenFormTitle">Request an AML report</b></span><span class="tiny-index">01 / 02</span></div>
+          <label for="walletAddress" data-i18n="walletAddress">Public wallet address</label><input id="walletAddress" autocomplete="off" spellcheck="false" maxlength="150" required placeholder="Paste address here">
+          <div class="field-row"><div class="field-group"><label for="network" data-i18n="network">Network</label><select id="network"><option>TRON (TRC20)</option><option>Ethereum</option><option>Bitcoin</option><option>Solana</option><option>BNB Smart Chain</option><option>TON</option><option>Other</option></select></div><div class="field-group"><label for="amlEmail" data-i18n="email">Email for report</label><input id="amlEmail" type="email" autocomplete="email" required placeholder="you@example.com"></div></div>
+          <div class="privacy-line"><svg><use href="#i-lock"/></svg><span data-i18n="publicOnly">Public address only. Never enter a seed phrase or private key.</span></div>
+          <label class="consent-row"><input id="amlConsent" type="checkbox" required><span data-i18n="amlConsent">I agree that this address and email are used to process my screening request.</span></label>
+          <button class="button-primary full-width" type="submit"><span data-i18n="startCheck">Continue to payment</span><svg><use href="#i-arrow"/></svg></button>
+          <p class="form-note" data-i18n="screenDisclaimer">The check starts after payment is confirmed. A report is an informational assessment, not a guarantee or exchange approval.</p>
+          <div class="form-result" id="amlResult" role="status" aria-live="polite" hidden></div>
+        </form>
+        <aside class="screen-side">
+          <div class="screen-side-head"><span class="side-number">01</span><div><h3 data-i18n="includedTitle">What’s included</h3><p data-i18n="includedText">One address screening with a written result from the operator’s configured AML provider.</p></div></div>
+          <div class="included-list"><div><span class="check-mark"><svg><use href="#i-check"/></svg></span><span data-i18n="includedOne">Address and network review</span></div><div><span class="check-mark"><svg><use href="#i-check"/></svg></span><span data-i18n="includedTwo">Risk indicators available from the screening provider</span></div><div><span class="check-mark"><svg><use href="#i-check"/></svg></span><span data-i18n="includedThree">A report status you can check online</span></div></div>
+          <div class="provider-note"><b data-i18n="providerNoteTitle">A note on results</b><p data-i18n="providerNoteText">AML data and risk categories vary by provider. This service cannot promise that another platform will accept an address.</p></div>
+          <form id="lookupForm" class="lookup-form"><label for="lookupId" data-i18n="lookupTitle">Already ordered a check?</label><div class="lookup-fields"><input id="lookupId" required placeholder="Report ID"><input id="lookupEmail" type="email" required placeholder="Email"><button type="submit" aria-label="Find report"><svg><use href="#i-arrow"/></svg></button></div><div class="lookup-result" id="lookupResult" role="status" aria-live="polite" hidden></div></form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="exchange-section" id="exchange"><div class="section-wrap exchange-wrap">
+      <div class="exchange-copy"><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="exchangeEyebrow">EXCHANGE DESK</span></div><h2 data-i18n="exchangeTitle">When you’re ready to move.</h2><p data-i18n="exchangeIntro">Tell us what you need. An operator confirms the live rate, availability and payment details before you send anything.</p>
+        <div class="service-list"><div><span class="service-icon"><svg><use href="#i-swap"/></svg></span><span><b data-i18n="serviceCard">Crypto → card</b><small data-i18n="serviceCardText">Exchange crypto for a bank card payout.</small></span></div><div><span class="service-icon"><svg><use href="#i-swap"/></svg></span><span><b data-i18n="serviceCrypto">Crypto → crypto</b><small data-i18n="serviceCryptoText">Swap one digital asset for another.</small></span></div><div><span class="service-icon"><svg><use href="#i-swap"/></svg></span><span><b data-i18n="serviceCash">Crypto → cash</b><small data-i18n="serviceCashText">Arrange an in-person cash payout.</small></span></div></div>
+      </div>
+      <form id="exchangeForm" class="exchange-card"><div class="card-topline"><span><svg><use href="#i-swap"/></svg><b data-i18n="exchangeFormTitle">Request an exchange</b></span><span class="tiny-index">DESK / 01</span></div>
+        <div class="field-row"><div class="field-group"><label for="exchangeType" data-i18n="direction">Direction</label><select id="exchangeType"><option value="crypto-card">Crypto → card</option><option value="crypto-crypto">Crypto → crypto</option><option value="crypto-cash">Crypto → cash</option></select></div><div class="field-group"><label for="exchangeAmount" data-i18n="amount">Amount to exchange</label><input id="exchangeAmount" inputmode="decimal" required placeholder="0.00"></div></div>
+        <div class="field-row"><div class="field-group"><label for="exchangeFrom" data-i18n="youSend">You send</label><select id="exchangeFrom"><option>USDT</option><option>BTC</option><option>ETH</option><option>USDC</option><option>SOL</option></select></div><div class="field-group"><label for="exchangeTo" data-i18n="youReceive">You receive</label><select id="exchangeTo"><option>EUR</option><option>USD</option><option>USDT</option><option>BTC</option><option>RSD</option></select></div></div>
+        <div class="field-row"><div class="field-group"><label for="exchangeNetwork" data-i18n="sendNetwork">Sending network</label><select id="exchangeNetwork"><option>TRON (TRC20)</option><option>Ethereum</option><option>Bitcoin</option><option>Solana</option><option>BNB Smart Chain</option><option>TON</option></select></div><div class="field-group"><label for="exchangeEmail" data-i18n="email">Email</label><input id="exchangeEmail" type="email" required placeholder="you@example.com"></div></div>
+        <label for="exchangeNote" data-i18n="exchangeNote">Note for the operator <span class="optional">(optional)</span></label><input id="exchangeNote" maxlength="300" placeholder="Country, preferred payout method, or question">
+        <label class="consent-row"><input id="exchangeConsent" type="checkbox" required><span data-i18n="exchangeConsent">I agree that my contact details are used to process this request.</span></label>
+        <div class="quote-disclaimer"><span class="quote-dot"></span><span data-i18n="rateNote">No funds are collected here. The operator confirms the current quote and next steps.</span></div>
+        <button class="button-dark full-width" type="submit"><span data-i18n="requestQuote">Request a quote</span><svg><use href="#i-arrow"/></svg></button><div class="form-result" id="exchangeResult" role="status" aria-live="polite" hidden></div>
+      </form>
+    </div></section>
+
+    <section class="steps-section section-wrap" id="how"><div class="section-heading compact"><div><div class="eyebrow dark"><span class="eyebrow-line"></span><span data-i18n="howEyebrow">A SIMPLE PROCESS</span></div><h2 data-i18n="howTitle">From address to report.</h2></div><p data-i18n="howIntro">A clear hand-off at every step. You’ll know when a request needs action.</p></div>
+      <div class="steps-grid"><article class="step-card"><span class="step-count">01</span><div class="step-rule"></div><h3 data-i18n="stepOneTitle">Submit a public address</h3><p data-i18n="stepOneText">Choose the matching network and enter an email for your report.</p></article><article class="step-card"><span class="step-count">02</span><div class="step-rule"></div><h3 data-i18n="stepTwoTitle">Confirm payment</h3><p data-i18n="stepTwoText">Use the payment instructions shown for your order. An operator confirms receipt.</p></article><article class="step-card"><span class="step-count">03</span><div class="step-rule"></div><h3 data-i18n="stepThreeTitle">Receive the result</h3><p data-i18n="stepThreeText">The operator reviews the provider’s screening and shares your report status.</p></article></div>
+    </section>
+
+    <section class="faq-section" id="faq"><div class="section-wrap faq-wrap"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="faqEyebrow">GOOD TO KNOW</span></div><h2 data-i18n="faqTitle">A few things before you start.</h2></div><div class="faq-list">
+      <details><summary data-i18n="faqOneQ">What does an AML check tell me?</summary><p data-i18n="faqOneA">It reports risk information available from the operator’s configured screening provider for the address and network you submit. Coverage varies by provider.</p></details>
+      <details><summary data-i18n="faqTwoQ">Does a low-risk result guarantee an exchange?</summary><p data-i18n="faqTwoA">No. Each exchange has a separate operator review, and other platforms may use different screening rules.</p></details>
+      <details><summary data-i18n="faqThreeQ">What should I never share?</summary><p data-i18n="faqThreeA">Never share a seed phrase, private key, account password or full card details. Only a public wallet address is needed for screening.</p></details>
+      <details><summary data-i18n="faqFourQ">How do I pay for a report?</summary><p data-i18n="faqFourA">Payment instructions appear after you submit a request. Payment is confirmed by an operator; online card processing is not enabled in this preview.</p></details>
+    </div></div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="#top"><svg class="brand-mark"><use href="#brand-mark"/></svg><span>Lucky <b>Exchange</b></span></a><p data-i18n="footerText">Wallet screening and exchange requests, handled with a human review.</p><div class="footer-links"><a href="#screening" data-i18n="navScreening">AML screening</a><a href="#exchange" data-i18n="navExchange">Exchange</a><button id="footerOperator" data-i18n="operator">Operator</button></div></div><div class="footer-bottom"><span>© <span id="year"></span> Lucky Exchange</span><span data-i18n="footerDisclaimer">Reports are informational. Rates and availability are confirmed by an operator.</span><span class="footer-orbit">LUCKY / ORBIT</span></div></footer>
+</div>
+
+<div class="admin-portal" id="adminPortal" hidden>
+  <header class="admin-header"><a class="brand" href="#" id="closeAdmin"><svg class="brand-mark"><use href="#brand-mark"/></svg><span>Lucky <b>Exchange</b></span></a><div class="admin-header-right"><span class="admin-tag"><span class="live-dot"></span><span data-i18n="adminConsole">Operator console</span></span><button id="adminBack" class="admin-exit" data-i18n="backToSite">Back to site</button></div></header>
+  <main class="admin-main">
+    <section class="admin-login" id="adminLoginPanel"><div class="login-art"><svg class="brand-mark"><use href="#brand-mark"/></svg><span>LUCKY / OPERATIONS</span></div><div class="admin-login-card"><div class="eyebrow dark"><span class="eyebrow-line"></span><span data-i18n="restricted">RESTRICTED AREA</span></div><h1 data-i18n="adminLoginTitle">Operator sign in.</h1><p data-i18n="adminLoginText">Use the admin password configured on the server.</p><form id="adminLoginForm"><label for="adminPassword" data-i18n="password">Password</label><input id="adminPassword" type="password" autocomplete="current-password" required><button type="submit" class="button-dark full-width"><span data-i18n="signIn">Sign in</span><svg><use href="#i-arrow"/></svg></button></form><p class="admin-login-message" id="adminLoginMessage" role="status"></p></div></section>
+    <section class="admin-dashboard" id="adminDashboard" hidden>
+      <div class="admin-title-row"><div><div class="eyebrow dark"><span class="eyebrow-line"></span><span data-i18n="adminWorkspace">OPERATIONS / OVERVIEW</span></div><h1 data-i18n="adminTitle">Operations desk.</h1><p data-i18n="adminSubtitle">Review paid screenings and exchange requests.</p></div><button id="adminLogout" class="secondary-button" data-i18n="signOut">Sign out</button></div>
+      <div class="admin-stats" id="adminStats"></div>
+      <div class="admin-settings-panel"><div class="admin-panel-heading"><div><span class="tiny-index">SETUP / 01</span><h2 data-i18n="settingsTitle">Screening settings</h2></div><span class="settings-state" data-i18n="settingsPrivate">Private to operators</span></div><form id="settingsForm" class="settings-form"><label><span data-i18n="screenPriceLabel">Price per address (EUR)</span><input id="settingPrice" type="number" min="0.01" max="9999" step="0.01" required></label><label class="instructions-label"><span data-i18n="paymentInstructions">Payment instructions</span><textarea id="settingInstructions" rows="3" maxlength="1500"></textarea></label><button class="button-dark" type="submit" data-i18n="saveSettings">Save settings</button></form></div>
+      <div class="admin-panel"><div class="admin-panel-heading"><div><span class="tiny-index">QUEUE / 02</span><h2 data-i18n="amlQueue">AML screening requests</h2></div><button id="refreshAdmin" class="refresh-admin" data-i18n="refresh">Refresh</button></div><div class="admin-table-wrap"><table><thead><tr><th data-i18n="tableOrder">Order</th><th data-i18n="tableAddress">Wallet / network</th><th data-i18n="tableCustomer">Customer</th><th data-i18n="tablePayment">Payment</th><th data-i18n="tableStatus">Status</th><th data-i18n="tableReport">Report / action</th></tr></thead><tbody id="amlRows"></tbody></table><div class="empty-table" id="emptyAml" hidden data-i18n="emptyAml">No screening requests yet.</div></div></div>
+      <div class="admin-panel"><div class="admin-panel-heading"><div><span class="tiny-index">QUEUE / 03</span><h2 data-i18n="exchangeQueue">Exchange requests</h2></div></div><div class="admin-table-wrap"><table><thead><tr><th data-i18n="tableOrder">Order</th><th data-i18n="tableDirection">Direction</th><th data-i18n="tableCustomer">Customer</th><th data-i18n="tableStatus">Status</th><th data-i18n="tableReport">Operator note</th><th></th></tr></thead><tbody id="exchangeRows"></tbody></table><div class="empty-table" id="emptyExchange" hidden data-i18n="emptyExchange">No exchange requests yet.</div></div></div>
+      <p class="admin-footnote" data-i18n="adminFootnote">Connect a payment processor, AML provider and production database before taking live payments.</p>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
