@@ -1588,5 +1588,101 @@
     "Teilen Sie nur Ihre öffentliche Wallet-Adresse. Geben Sie niemals Seed-Phrase, privaten Schlüssel, Passwort oder Bestätigungscode weiter.",
     "Ne partagez que votre adresse publique. Ne communiquez jamais votre phrase de récupération, clé privée, mot de passe ou code de vérification.",
     "Отправляйте только публичный адрес кошелька. Никому не передавайте seed-фразу, приватный ключ, пароль или код подтверждения."
+  ],
+  "Перед обменом нужно пройти AML-проверку.": [
+    "Complete an AML check before exchanging.",
+    "Führen Sie vor dem Tausch eine AML-Prüfung durch.",
+    "Effectuez une vérification AML avant l’échange.",
+    "Перед обменом нужно пройти AML-проверку."
+  ],
+  "Менеджер поможет проверить адрес кошелька, объяснит результат и подскажет дальнейшие шаги.": [
+    "The manager will help check your wallet address, explain the result and guide you through the next steps.",
+    "Der Manager hilft bei der Prüfung Ihrer Wallet-Adresse, erklärt das Ergebnis und zeigt die nächsten Schritte.",
+    "Le conseiller vous aidera à vérifier l’adresse du portefeuille, expliquera le résultat et indiquera la suite.",
+    "Менеджер поможет проверить адрес кошелька, объяснит результат и подскажет дальнейшие шаги."
+  ],
+  "Проверить кошелёк с менеджером": [
+    "Check your wallet with the manager",
+    "Wallet mit dem Manager prüfen",
+    "Vérifier le portefeuille avec le conseiller",
+    "Проверить кошелёк с менеджером"
+  ],
+  "Проверка кошелька перед обменом": [
+    "Wallet check before exchange",
+    "Wallet-Prüfung vor dem Tausch",
+    "Vérification du portefeuille avant l’échange",
+    "Проверка кошелька перед обменом"
+  ],
+  "Напишите менеджеру: он поможет проверить адрес кошелька, объяснит результат и подскажет дальнейшие шаги.": [
+    "Message the manager. They will help check your wallet address, explain the result and guide you through the next steps.",
+    "Schreiben Sie dem Manager. Er hilft bei der Prüfung Ihrer Wallet-Adresse, erklärt das Ergebnis und zeigt die nächsten Schritte.",
+    "Écrivez au conseiller. Il vous aidera à vérifier l’adresse du portefeuille, expliquera le résultat et indiquera la suite.",
+    "Напишите менеджеру: он поможет проверить адрес кошелька, объяснит результат и подскажет дальнейшие шаги."
+  ],
+  "ЭТАПЫ AML-ПРОВЕРКИ": [
+    "AML CHECK STEPS",
+    "ABLAUF DER AML-PRÜFUNG",
+    "ÉTAPES DE LA VÉRIFICATION AML",
+    "ЭТАПЫ AML-ПРОВЕРКИ"
+  ],
+  "Пройдём проверку вместе": [
+    "We’ll go through the check together",
+    "Wir gehen die Prüfung gemeinsam durch",
+    "Effectuons la vérification ensemble",
+    "Пройдём проверку вместе"
+  ],
+  "Напишите менеджеру, укажите сеть и отправьте только публичный адрес кошелька. Менеджер поможет пройти AML-проверку и объяснит результат.": [
+    "Message the manager, name the network and share only your public wallet address. The manager will help with the AML check and explain the result.",
+    "Schreiben Sie dem Manager, nennen Sie das Netzwerk und senden Sie nur Ihre öffentliche Wallet-Adresse. Der Manager hilft bei der AML-Prüfung und erklärt das Ergebnis.",
+    "Écrivez au conseiller, indiquez le réseau et transmettez uniquement votre adresse publique. Il vous aidera pour la vérification AML et vous expliquera le résultat.",
+    "Напишите менеджеру, укажите сеть и отправьте только публичный адрес кошелька. Менеджер поможет пройти AML-проверку и объяснит результат."
+  ],
+  "ДО ПЕРЕВОДА": [
+    "BEFORE TRANSFER",
+    "VOR DER ÜBERWEISUNG",
+    "AVANT LE TRANSFERT",
+    "ДО ПЕРЕВОДА"
+  ],
+  "Сначала AML-проверка": [
+    "AML check first",
+    "Zuerst die AML-Prüfung",
+    "D’abord la vérification AML",
+    "Сначала AML-проверка"
+  ],
+  "Не отправляйте криптовалюту, пока менеджер не проверит адрес и не подтвердит дальнейшие действия.": [
+    "Do not send crypto until the manager checks the address and confirms the next steps.",
+    "Senden Sie keine Kryptowährung, bis der Manager die Adresse geprüft und die nächsten Schritte bestätigt hat.",
+    "N’envoyez pas de crypto avant que le conseiller ait vérifié l’adresse et confirmé la suite.",
+    "Не отправляйте криптовалюту, пока менеджер не проверит адрес и не подтвердит дальнейшие действия."
+  ],
+  "Менеджер подскажет следующий шаг": [
+    "The manager will explain what to do next",
+    "Der Manager erklärt den nächsten Schritt",
+    "Le conseiller vous indiquera la prochaine étape",
+    "Менеджер подскажет следующий шаг"
+  ],
+  "Что отправить": [
+    "What to share",
+    "Was Sie senden sollten",
+    "À transmettre",
+    "Что отправить"
+  ],
+  "Публичный адрес кошелька и сеть. Не отправляйте seed-фразу, приватный ключ, пароль или код подтверждения.": [
+    "Your public wallet address and network. Never send a seed phrase, private key, password or verification code.",
+    "Ihre öffentliche Wallet-Adresse und das Netzwerk. Senden Sie niemals eine Seed-Phrase, einen privaten Schlüssel, ein Passwort oder einen Bestätigungscode.",
+    "Votre adresse publique et le réseau. N’envoyez jamais de phrase de récupération, clé privée, mot de passe ou code de vérification.",
+    "Публичный адрес кошелька и сеть. Не отправляйте seed-фразу, приватный ключ, пароль или код подтверждения."
+  ],
+  "Что будет дальше": [
+    "What happens next",
+    "Wie es weitergeht",
+    "Et ensuite ?",
+    "Что будет дальше"
+  ],
+  "Менеджер поможет с проверкой, разъяснит результат и сообщит, можно ли переходить к обмену.": [
+    "The manager will help with the check, explain the result and tell you whether you can proceed with the exchange.",
+    "Der Manager hilft bei der Prüfung, erklärt das Ergebnis und sagt Ihnen, ob Sie mit dem Tausch fortfahren können.",
+    "Le conseiller vous aidera pour la vérification, expliquera le résultat et vous dira si vous pouvez poursuivre l’échange.",
+    "Менеджер поможет с проверкой, разъяснит результат и сообщит, можно ли переходить к обмену."
   ]
 }
