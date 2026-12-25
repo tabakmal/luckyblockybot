@@ -53,8 +53,6 @@ function page(name) {
   if(tg?.BackButton) {if(name==='exchange')tg.BackButton.hide();else tg.BackButton.show();}
 }
 document.addEventListener('click',e=>{
-  const externalAml=e.target.closest('[data-external-aml]');
-  if(externalAml&&tg?.openLink){e.preventDefault();tg.openLink(externalAml.href);return;}
   const nav=e.target.closest('[data-page]');if(nav){page(nav.dataset.page);return;}
   const doc=e.target.closest('[data-doc]');if(doc){showDoc(doc.dataset.doc);return;}
 });

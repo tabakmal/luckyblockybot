@@ -65,8 +65,8 @@
         </div>
         <div class="aml-banner" role="note">
           <div class="aml-banner-icon"><svg><use href="#i-shield"/></svg></div>
-          <div class="aml-banner-copy"><strong>Проверьте кошелёк, прежде чем отправлять</strong><p>Оценка внешнего AML-сервиса и отдельное решение оператора перед реквизитами.</p></div>
-          <button type="button" class="aml-banner-cta" data-page="aml">Проверить адрес <svg><use href="#i-arrow"/></svg></button>
+          <div class="aml-banner-copy"><strong>Нужна помощь с обменом?</strong><p>Менеджер ответит на вопросы по направлению, заявке и проверке кошелька.</p></div>
+          <button type="button" class="aml-banner-cta" data-page="support">Написать менеджеру <svg><use href="#i-arrow"/></svg></button>
         </div>
         <div class="dashboard">
           <div class="exchange-panel">
@@ -116,35 +116,28 @@
         </div>
       </section>
       <section id="page-aml" class="page" hidden>
-        <div class="page-heading"><div><div class="eyebrow"><span></span> WALLET SAFETY</div><h1>Проверьте кошелёк, прежде чем отправлять<span class="accent">.</span></h1><p>Предварительно оцените адрес в AML Rescan, затем дождитесь отдельной проверки оператора Lucky Exchange.</p></div></div>
+        <div class="page-heading"><div><div class="eyebrow"><span></span> WALLET SAFETY</div><h1>Проверка кошелька<span class="accent">.</span></h1><p>Если у вас есть вопрос по AML-проверке, адресу или заявке, напишите менеджеру Lucky Exchange. Он подскажет порядок проверки и дальнейшие шаги.</p></div></div>
         <div class="aml-page-grid">
-          <article class="aml-provider-card">
-            <div class="aml-provider-meta"><span class="aml-badge">ВНЕШНИЙ СЕРВИС</span><span class="aml-free">3 проверки для новых пользователей</span></div>
-            <h2>Проверка адреса в AML Rescan</h2>
-            <p>Сторонний сервис анализирует публичный адрес и показывает оценку риска в процентах и категории, которые сам сервис считает подозрительными.</p>
-            <div class="aml-provider-points">
-              <div><span class="aml-point-icon">01</span><span><strong>Выберите сеть</strong><small>Ethereum, Tron, BNB Smart Chain или Solana</small></span></div>
-              <div><span class="aml-point-icon">02</span><span><strong>Вставьте адрес вручную</strong><small>На открытой странице доступна форма проверки адреса</small></span></div>
-              <div><span class="aml-point-icon">03</span><span><strong>Посмотрите результат</strong><small>Сервис показывает оценку риска от 0 до 100%</small></span></div>
-            </div>
-            <a class="primary aml-provider-link" href="https://get-check.me/?r=JiOb6Fw04sCc" target="_blank" rel="noopener noreferrer" data-external-aml>Перейти к AML Rescan <svg><use href="#i-arrow"/></svg></a>
-            <p class="aml-provider-footnote">На сайте AML Rescan указаны 3 бесплатные проверки для новых пользователей и платные пакеты. Тарифы, доступность и правила обработки данных определяет сторонний сервис.</p>
-          </article>
           <article class="aml-human-card">
             <div class="aml-human-icon"><svg><use href="#i-support"/></svg></div>
-            <span class="micro">РУЧНАЯ ПРОВЕРКА</span>
-            <h2>Заявку смотрит менеджер</h2>
-            <p>Отчёт AML Rescan не одобряет заявку автоматически. Оператор Lucky Exchange отдельно проверяет адрес до отправки реквизитов.</p>
-            <div class="aml-time"><svg><use href="#i-clock"/></svg><span>Обычно 3–10 минут</span></div>
-            <button type="button" class="secondary aml-manager-button" data-page="support">Задать вопрос менеджеру <svg><use href="#i-arrow"/></svg></button>
+            <span class="micro">ПОДДЕРЖКА МЕНЕДЖЕРА</span>
+            <h2>Разберём ваш вопрос</h2>
+            <p>Расскажите, по какому направлению обмениваете и что нужно проверить. Не отправляйте приватные ключи, seed-фразы, пароли или данные банковской карты.</p>
+            <button type="button" class="secondary aml-manager-button" data-page="support">Написать менеджеру <svg><use href="#i-arrow"/></svg></button>
+          </article>
+          <article class="aml-provider-card aml-review-card">
+            <div class="aml-human-icon"><svg><use href="#i-shield"/></svg></div>
+            <span class="micro">ПОРЯДОК ПРОВЕРКИ</span>
+            <h2>Перед переводом</h2>
+            <p>Проверка проходит до согласования реквизитов. Дождитесь подтверждения менеджера и не отправляйте средства заранее.</p>
+            <div class="aml-time"><svg><use href="#i-clock"/></svg><span>Менеджер сообщит дальнейшие шаги</span></div>
           </article>
         </div>
         <div class="aml-risk-grid">
-          <article class="aml-risk-card"><span class="aml-risk-number">A</span><h3>Санкции и риск-факторы</h3><p>AML Rescan указывает среди факторов санкции, миксеры, украденные средства, дарк-маркеты и мошеннические источники. Полный список — на сайте сервиса.</p></article>
-          <article class="aml-risk-card"><span class="aml-risk-number">B</span><h3>История адреса</h3><p>По описанию AML Rescan, анализируются история кошелька и связанные с ним транзакции.</p></article>
-          <article class="aml-risk-card"><span class="aml-risk-number">C</span><h3>Оценка риска</h3><p>Сервис показывает риск в процентах. Это ориентир, а не гарантия принятия адреса биржей или успешного перевода.</p></article>
+          <article class="aml-risk-card"><span class="aml-risk-number">01</span><h3>Что подготовить</h3><p>Публичный адрес кошелька и название сети — менеджеру этого достаточно, чтобы начать проверку.</p></article>
+          <article class="aml-risk-card"><span class="aml-risk-number">02</span><h3>Не передавайте доступы</h3><p>Lucky Exchange не попросит seed-фразу, приватный ключ, пароль или код подтверждения.</p></article>
         </div>
-        <div class="aml-safety-note"><svg><use href="#i-shield"/></svg><p>В форме AML Rescan адрес вводится вручную. Указывайте только публичный адрес кошелька. Никому не передавайте seed-фразу, приватный ключ или пароль и не отправляйте средства до подтверждения оператора.</p></div>
+        <div class="aml-safety-note"><svg><use href="#i-shield"/></svg><p>Отправляйте только публичный адрес кошелька. Никому не передавайте seed-фразу, приватный ключ, пароль или код подтверждения.</p></div>
         <button type="button" class="aml-back" data-page="exchange">← Вернуться к обмену</button>
       </section>
       <section id="page-orders" class="page" hidden>

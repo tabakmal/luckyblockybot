@@ -3,13 +3,7 @@
   const normalize=value=>languages.includes(String(value||'').toLowerCase().split(/[-_]/)[0])?String(value).toLowerCase().split(/[-_]/)[0]:'en';
   let stored='';
   try {stored=localStorage.getItem('lucky-language')||'';} catch {}
-  let telegramLanguage=window.Telegram?.WebApp?.initDataUnsafe?.user?.language_code;
-  try {
-    const hash=new URLSearchParams(location.hash.slice(1));
-    const init=new URLSearchParams(hash.get('tgWebAppData')||'');
-    telegramLanguage ||= JSON.parse(init.get('user')||'{}').language_code;
-  } catch {}
-  const language=normalize(stored||telegramLanguage||navigator.language);
+  const language=normalize(stored||'en');
   let dictionary={}, matcher=null;
   const translate=value=>{
     if(typeof value!=='string'||!/[А-Яа-яЁё]/.test(value)) return value;
@@ -68,6 +62,15 @@
     });
     observer.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:attributes});
     const select=document.querySelector('#languageSelect');
-    if(select) {select.value=language;select.onchange=()=>window.LuckyLocale.setLanguage(select.value);}
+    if(select) {
+      select.value=language;
+      select.onchange=async()=>{
+        const selected=normalize(select.value), tg=window.Telegram?.WebApp;
+        try {
+          if(tg?.initData) await fetch('/api/language',{method:'POST',headers:{'Content-Type':'application/json','X-Telegram-Init-Data':tg.initData},body:JSON.stringify({language:selected})});
+        } catch {}
+        window.LuckyLocale.setLanguage(selected);
+      };
+    }
   });
 })();
