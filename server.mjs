@@ -28,8 +28,9 @@ db.languages ||= {};
 const adminChat=config.manager;
 if (typeof db.managerChatId==='string' && /^-?[1-9]\d{0,15}$/.test(db.managerChatId)) config.manager=db.managerChatId;
 function save() {
-  writeFileSync(dbPath+'.tmp',JSON.stringify(db,null,2),{mode:0o600});
-  renameSync(dbPath+'.tmp',dbPath);
+  const temporary=path.join(dataDir,'store.'+process.pid+'.'+randomBytes(8).toString('hex')+'.tmp');
+  writeFileSync(temporary,JSON.stringify(db,null,2),{mode:0o600,flag:'wx'});
+  renameSync(temporary,dbPath);
 }
 const sessions=new Map(), quotes=new Map(), rateLimits=new Map();
 const id=()=>randomBytes(18).toString('hex');
@@ -123,6 +124,12 @@ const server=http.createServer(async(req,res)=>{
       if (req.method==='GET' && p==='/api/catalog') return json(res,200,{assets:ASSETS.map(({rate,...a})=>a),version:DOC_VERSION});
       if (req.method==='GET' && /^\/api\/docs\/(privacy|offer)$/.test(p)) return json(res,200,{text:documentText(p.split('/').at(-1),req.headers['x-lucky-language']),version:DOC_VERSION});
       const user=auth(req,res);
+      if (req.method==='POST' && p==='/api/language') {
+        const b=await body(req), selected=String(b.language||'').toLowerCase();
+        if (!['en','de','fr','ru'].includes(selected)) throw Error('Unsupported language');
+        db.languages[String(user)]=selected;save();
+        return json(res,200,{language:selected});
+      }
       if (req.method==='GET' && p==='/api/orders') return json(res,200,{orders:db.orders.filter(o=>o.userId===user).map(({userId,destination,requestKey,amlHistory,...o})=>({...o,amlStatus:o.amlStatus||'pending'})).reverse()});
       if (req.method==='POST' && p==='/api/quote') {
         const b=await body(req);
@@ -208,12 +215,12 @@ const server=http.createServer(async(req,res)=>{
       return json(res,404,{error:'Не найдено'});
     }
     if (!['GET','HEAD'].includes(req.method)) return json(res,405,{error:'Метод не поддерживается'});
-    const relative=p==='/'?'index.html':decodeURIComponent(p).replace(/^\//,'');
+    const relative=p==='/'?'landing.html':(p==='/exchange'||p==='/exchange/'?'index.html':decodeURIComponent(p).replace(/^\//,''));
     const base=path.join(root,'public'), file=path.resolve(base,relative);
     if (!file.startsWith(base+path.sep) || !existsSync(file) || !statSync(file).isFile() || !types[path.extname(file)]) {
       return json(res,404,{error:'Не найдено'});
     }
-    res.writeHead(200,{'Content-Type':types[path.extname(file)],'Cache-Control':relative==='index.html'?'no-cache':'public, max-age=300'});
+    res.writeHead(200,{'Content-Type':types[path.extname(file)],'Cache-Control':['index.html','landing.html'].includes(relative)?'no-cache':'public, max-age=300'});
     res.end(req.method==='HEAD'?'':readFileSync(file));
   } catch(e) { if (!res.headersSent) json(res,400,{error:e.message||'Ошибка запроса'}); else res.end(); }
 });
@@ -280,14 +287,17 @@ async function send(chat,text,extra={}) { return telegram('sendMessage',{chat_id
 let broadcastActive=false;
 const broadcastPause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 const creativeButton={en:'Open mini app',de:'Mini-App öffnen',fr:'Ouvrir la mini-app',ru:'Открыть мини-приложение'};
-async function sendCreativePhoto(chat,index,lang) {
+async const creativeManagerButton={en:'Message manager',de:'Manager kontaktieren',fr:'Contacter le conseiller',ru:'Написать менеджеру'};
+function sendCreativePhoto(chat,index,lang) {
   const selected=language(lang), image=creativeAssets[String(index)], caption=creativeCaptions[index-1]?.[selected];
   if (!image || !caption) throw Error('Creative is unavailable');
   const form=new FormData();
   form.set('chat_id',String(chat));
   form.set('photo',new Blob([Buffer.from(image,'base64')],{type:'image/jpeg'}),'lucky-creative-'+index+'.jpg');
   form.set('caption',caption);
-  form.set('reply_markup',JSON.stringify({inline_keyboard:[[{text:creativeButton[selected],web_app:{url:config.url}}]]}));
+  const managerUrl=index===4 && /^[1-9]\\d{0,15}$/.test(String(config.manager))?'tg://user?id='+config.manager:null;
+  const action=managerUrl?{text:creativeManagerButton[selected],url:managerUrl}:{text:creativeButton[selected],web_app:{url:config.url}};
+  form.set('reply_markup',JSON.stringify({inline_keyboard:[[action]]}));
   const response=await fetch('https://api.telegram.org/bot'+config.token+'/sendPhoto',{method:'POST',body:form,signal:AbortSignal.timeout(20000)});
   const result=await response.json();
   if (!result.ok) throw Error(result.description||'Telegram photo delivery failed');
@@ -323,7 +333,7 @@ async function managerAllowed(chat,uid,allowedChat=config.manager) {
     return ['administrator','creator'].includes(member.status);
   } catch { return false; }
 }
-function userLanguage(uid,fallback) {return language(db.languages[uid]||fallback);}
+function userLanguage(uid) {return language(db.languages[uid]||'en');}
 async function handleUpdate(u) {
   if (u.callback_query) {
     const c=u.callback_query, uid=String(c.from.id);

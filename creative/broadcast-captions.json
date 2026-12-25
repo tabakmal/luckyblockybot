@@ -18,10 +18,10 @@
     "ru": "Оператор вручную проверяет кошелёк отправки по AML до отправки платёжных инструкций."
   },
   {
-    "en": "Please wait for the wallet review and the manager’s confirmed instructions before sending funds.",
-    "de": "Warten Sie die Wallet-Prüfung und die bestätigten Anweisungen des Managers ab, bevor Sie Geld senden.",
-    "fr": "Attendez la vérification du portefeuille et les instructions confirmées du conseiller avant tout envoi.",
-    "ru": "Дождитесь проверки кошелька и подтверждённых инструкций менеджера, прежде чем переводить средства."
+    "en": "Need help with a wallet review or exchange? Message the Lucky Exchange manager for the next steps. Wait for confirmation before sending funds.",
+    "de": "Fragen zur Wallet-Prüfung oder zum Tausch? Schreiben Sie dem Lucky Exchange Manager für die nächsten Schritte. Warten Sie mit der Überweisung auf die Bestätigung.",
+    "fr": "Besoin d’aide pour la vérification du portefeuille ou l’échange ? Écrivez au conseiller Lucky Exchange pour connaître la suite. Attendez la confirmation avant tout transfert.",
+    "ru": "Нужна помощь с проверкой кошелька или обменом? Напишите менеджеру Lucky Exchange — он подскажет дальнейшие шаги. Дождитесь подтверждения перед переводом средств."
   },
   {
     "en": "The rate shown in the mini app is indicative. The manager confirms availability and final terms for each request.",
